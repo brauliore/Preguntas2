@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Preguntas2._0.ModificarJugador"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Preguntas2._0"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="ModificarJugador"
+    >
+    
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- ComboBox -->
+        <ComboBox x:Name="comboBox1"
+                  PlaceholderText="Selecciona un jugador"
+                  SelectionChanged="myComboBox_SelectionChanged"
+                  Grid.Row="0"
+                  Grid.ColumnSpan="2"
+                  Width="267"
+                  HorizontalAlignment="Left"/>
+
+        <!-- label1Jugador -->
+        <TextBlock x:Name="label1Jugador"
+                   Grid.Row="1"
+                   Grid.Column="0"
+                   Text="Jugador: "
+                   Margin="0,20"
+                   VerticalAlignment="Center"/>
+
+        <!-- NombreJugador -->
+        <TextBlock x:Name="NombreJugador"
+                   Grid.Row="1"   
+                   Grid.Column="1"
+                   FontSize="28"
+                   FontWeight="Bold"/>
+
+        <!-- label1Puntaje -->
+        <TextBlock x:Name="label1Puntaje"
+                   Grid.Row="3"
+                   Grid.Column="0"
+                   Text="Puntaje:"
+                   
+                   VerticalAlignment="Center"/>
+
+        <!-- Puntaje -->
+        <TextBox x:Name="Puntaje"
+                 Grid.Row="3"
+                 Grid.Column="1"
+                 Width="218"
+                 Margin="0,5"/>
+
+        <!-- label1Comodines -->
+        <TextBlock x:Name="label1Comodines"
+                   Grid.Row="4"    
+                   Grid.Column="0"
+                   Text="Comodines:"
+                   FontWeight="SemiBold"/>
+
+        <!-- Label1Comodin5050 -->
+        <TextBlock x:Name="Label1Comodin5050"
+                   Grid.Row="5"  
+                   Grid.Column="0"
+                   Text="50/50:"
+                   VerticalAlignment="Center"/>
+
+        <!-- Comodin5050 -->
+        <TextBox x:Name="Comodin5050"
+                 Grid.Row="5" 
+                 Grid.Column="1"
+                 Margin="0,5"
+                 Width="218"/>
+
+        <!-- label1 (Ver Opciones) -->
+        <TextBlock x:Name="label1"
+                   Grid.Row="6"   
+                   Grid.Column="0"
+                   Text="Ver Opciones:"
+                   VerticalAlignment="Center"/>
+
+        <!-- ComdinVerOpciones -->
+        <TextBox x:Name="ComdinVerOpciones"
+                 Grid.Row="6"    
+                 Grid.Column="1"
+                 Margin="0,5"
+                 Width="218"/>
+
+        <!-- label2 (Skip Pregunta) -->
+        <TextBlock x:Name="label2"
+                   Grid.Row="7"   
+                   Grid.Column="0"
+                   Text="Skip Pregunta:"
+                   VerticalAlignment="Center"/>
+
+        <!-- ComodinSkipPregunta -->
+        <TextBox x:Name="ComodinSkipPregunta"
+                 Grid.Row="7"    
+                 Grid.Column="1"       
+                 Margin="0,5"
+                 Width="218"/>
+
+        <!-- label3 (Robar Pregunta) -->
+        <TextBlock x:Name="label3"
+                   Grid.Row="8"    
+                   Grid.Column="0"
+                   Text="Robar Pregunta:"
+                   Margin="0,0,10,0"
+                   VerticalAlignment="Center"/>
+
+        <!-- ComodinRobarPregunta -->
+        <TextBox x:Name="ComodinRobarPregunta"
+                 Grid.Row="8" 
+                 Grid.Column="1" 
+                 Margin="0,5"
+                 Width="218"/>
+
+        <!-- label4 (Pista) -->
+        <TextBlock x:Name="label4"
+                   Grid.Row="9" 
+                   Grid.Column="0"
+                   Text="Pista:"
+                   VerticalAlignment="Center"/>
+
+        <!-- ComodinPista -->
+        <TextBox x:Name="ComodinPista"
+                 Grid.Row="9"   
+                 Grid.Column="1"
+                 Margin="0,5"
+                 Width="218"/>
+
+        <!-- GuardarCambios Button -->
+        <Button x:Name="GuardarCambios"
+                Grid.Row="13"
+                Grid.Column="1"
+                Content="Guardar Cambios"
+                Height="53"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Bottom"
+                Margin="20,20"
+                Click="GuardarCambios_Click"/>
+
+    </Grid>
+</Window>

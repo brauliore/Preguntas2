@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+    
+<Window
+    x:Class="Preguntas2._0.PanelPreguntas"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Preguntas2._0"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:modelos="using:Preguntas.Modelos"
+    xmlns:Interactivity="using:Microsoft.Xaml.Interactivity"
+    mc:Ignorable="d"
+    Title="PanelPreguntas">
+        <Grid>
+            <Grid.RowDefinitions>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Contenido principal (lado izquierdo) -->
+            <Grid Grid.Column="0" Grid.Row="0" Margin="20">
+               
+                <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+                
+                    <TextBlock x:Name="label1" FontSize="28" Text="Jugador Actual:" FontFamily="Super Wonder" CharacterSpacing="20" Margin="3" />
+
+                    <TextBlock x:Name="JugadorActual" Text="label2" FontSize="40" Margin="10,0" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
+                    
+                    <TextBlock x:Name="label2" Text="Siguiente:" FontFamily="Super Wonder" FontSize="20" CharacterSpacing="20" Margin="8" />
+
+                    <!-- SiguienteJugador -->
+                    <TextBlock x:Name="SiguienteJugador" Text="label3" FontSize="40" Margin="10,0" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
+                
+                        <!-- CambiarJugador -->
+                    <Button x:Name="CambiarJugador" Content="Cambio de jugador" Click="CambiarJugador_Click" />
+
+                    <!-- ModificarJugadorBoton -->
+                    <Button x:Name="ModificarJugadorBoton" Content="Modificar jugador" Click="ModificarJugador_Click" />
+                </StackPanel>
+                <!--<Canvas x:Name="MainCanvas" Width="Auto" Height="Auto" />-->
+                
+        </Grid>
+        <Grid x:Name="MainGrid" Grid.Column="0" Grid.Row="1">
+            <!-- El Grid se llenará dinámicamente desde C# -->
+        </Grid>
+
+        <!-- listView1 (lado derecho) -->
+            <!--<ListView x:Name="listView1" Grid.Column="1" Grid.RowSpan="2"
+                  Background="{ThemeResource SystemControlBackgroundBaseLowBrush}" 
+                  BorderThickness="0" 
+                  FontFamily="Century Gothic" FontSize="12" 
+                  SelectionMode="Single" IsItemClickEnabled="False">-->
+
+            <!-- XAML - Simple ListView -->
+            <ListView x:Name="listView1"              
+                  Grid.Column="1" Grid.RowSpan="2"
+                  Background="{ThemeResource SystemControlBackgroundBaseLowBrush}"
+                  BorderThickness="4" 
+                  SelectionMode="None"
+                  IsItemClickEnabled="False">
+                <ListView.ItemTemplate>
+                <DataTemplate x:DataType="modelos:ParticipanteDisplayItem">
+                    <Grid x:Name="ItemRoot" Background="{x:Bind ColorHex, Mode=OneWay}">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock x:Name="TxtTitulo" 
+                               Grid.Column="0" 
+                               Text="{x:Bind Titulo}" 
+                               VerticalAlignment="Center"
+                               FontFamily="Century Gothic"    
+                               FontSize="20" Margin="10,0,10,0"
+                               FontWeight="{x:Bind FontWeightTitulo}" />
+
+                        <TextBlock x:Name="TxtValor" 
+                               Grid.Column="1" 
+                               Text="{x:Bind Valor}"     
+                               VerticalAlignment="Center"
+                               FontFamily="Century Gothic"
+                               FontSize="20" Margin="0,0,20,0"
+                               FontWeight="{x:Bind FontWeightTitulo}"/>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+                <ListView.ItemContainerStyle>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+                    <Setter Property="VerticalContentAlignment" Value="Stretch"/>
+                    <Setter Property="Padding" Value="0"/>
+                    <Setter Property="Margin" Value="0,-4,0,0"/>
+                    <Setter Property="BorderThickness" Value="1"/>
+                    <Setter Property="BorderBrush" Value="White"/>
+                    
+                </Style>
+                </ListView.ItemContainerStyle>
+            </ListView>
+        </Grid>
+    </Window>

@@ -1,0 +1,84 @@
+<Window
+    x:Class="Preguntas2._0.Pregunta"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Preguntas2._0"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Pregunta">
+
+    <Grid>
+        <Grid.Transitions>
+            <EntranceThemeTransition 
+            FromHorizontalOffset="50" 
+            FromVerticalOffset="0" />
+        </Grid.Transitions>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Assets/fondoPregunta3.png" Stretch="Fill" />
+        </Grid.Background>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="160" /> <!-- Header -->
+            <RowDefinition Height="Auto" /> <!-- Info / controls -->
+            <RowDefinition Height="*" />    <!-- Images/Videos (fill available space) -->
+            <RowDefinition Height="Auto" /> <!-- Options -->
+            <RowDefinition Height="Auto" /> <!-- Bottom actions -->
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="1000" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Header -->
+        <TextBlock x:Name="PreguntaLabel" FontFamily="Super Wonder" Grid.Row="0" Grid.ColumnSpan="3" Text="Pregunta" FontSize="50" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap" />
+
+        <!-- Info (left) -->
+        <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical" Margin="40,50,0,0">
+            <TextBlock x:Name="label1" Text="Jugador:" FontSize="27.75" FontWeight="Bold" FontFamily="Super Wonder" CharacterSpacing="40"/>
+            <TextBlock x:Name="Jugador" Text="label2" FontSize="50.75" FontWeight="Bold" Margin="0,0,0,20" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
+            <TextBlock x:Name="label3" Text="Valor:" FontSize="27.75" FontWeight="Bold" FontFamily="Super Wonder" CharacterSpacing="40"/>
+            <TextBlock x:Name="ValorPregunta" Text="ValorPregunta" FontSize="50.75" FontWeight="Bold" Margin="0,0,0,20" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
+            <TextBlock x:Name="label2" Text="Tiempo:" FontSize="27.75" FontWeight="Bold" FontFamily="Super Wonder" CharacterSpacing="40" />
+            <TextBlock x:Name="TimerLabel" Text="" FontSize="50.75" FontWeight="Bold" Foreground="Cyan" FontFamily="KG Teacher Jordan" />
+        </StackPanel>
+
+        <!-- Mostrar/Ocultar (right) -->
+        <StackPanel Grid.Row="1" Grid.Column="3" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,50,20,0">
+            <Button x:Name="BotonMostarOcultarPregunta" Content="Mostrar" Click="MostarOcultarPregunta_Click" />
+        </StackPanel>
+
+        <StackPanel x:Name="Media" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Center" Width="900" Height="500" Margin="0,80,0,0" CornerRadius="30">
+            
+        </StackPanel>
+
+        <!-- Opciones en una cuadrícula 2x2 -->
+        <StackPanel Grid.Row="1" Grid.Column="2" Orientation="Vertical" HorizontalAlignment="Left" Margin="10,80,0,0" Spacing="8">
+            <Button x:Name="OpcionA" Content="Opcion1" Background="PaleGoldenrod" Foreground="Black" FontSize="28.25" Click="OpcionA_Click" />
+            <Button x:Name="OpcionB" Content="Opcion2" Background="PaleTurquoise" Foreground="Black" FontSize="28.25" Click="OpcionB_Click" />
+            <Button x:Name="OpcionC" Content="Opcion3" Background="LightSalmon" Foreground="Black" FontSize="28.25" Click="OpcionC_Click" />
+            <Button x:Name="OpcionD" Content="Opcion4" Background="Plum" Foreground="Black" FontSize="28.25" Click="OpcionD_Click" />
+        </StackPanel>
+
+        <!-- Bottom action buttons -->
+        <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10" Spacing="8">
+            <Button x:Name="BotonMostrarOpciones" Content="MostrarOpciones" Background="PowderBlue" Foreground="Navy" Click="MostrarOpciones_Click" />
+            <Button x:Name="BotonSkipPregunta" Content="Skip Pregunta" Background="PowderBlue" Foreground="Navy" Click="SkipPregunta_Click" />
+            <Button x:Name="BotonRobarPregunta" Click="RobarPregunta_Click">
+                <Border x:Name="StartBorder" Background="Transparent">
+                    <!--<StackPanel Orientation="Horizontal" VerticalAlignment="Center">-->
+                        <Image x:Name="StartIcon" Width="180" Height="98" Source="ms-appx:///Assets/PruebaRobarPregunta1.png" Stretch="UniformToFill"/>
+                    <!--</StackPanel>-->
+                </Border>
+            </Button>
+            <Button x:Name="BotonCincuentaCincuenta" Content="50/50" Background="PowderBlue" Foreground="Navy" Click="CincuentaCincuenta_Click"  />
+            <Button x:Name="BotonPista" Content="Pista" Background="PowderBlue" Foreground="Navy" Width="160" Height="80" Click="Pista_Click" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,50,20,0">
+            <Button x:Name="RespuestaIncorrecta" Content="X" Background="Crimson" Foreground="White" Width="80" Click="RespuestaIncorrecta_Click" />
+            <Button x:Name="RespuestaCorrecta" Content="✓" Background="Teal" Foreground="White" Width="80" Click="RespuestaCorrecta_Click" />
+        </StackPanel>
+    </Grid>
+    
+</Window>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+    
+<Window
+    x:Class="Preguntas2._0.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:Preguntas2._0"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Preguntas2.0">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- StackPanel para los participantes equidistantes verticalmente -->
+        <StackPanel Grid.Row="0" Orientation="Vertical" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20">
+            <!-- Participante1 -->
+            <StackPanel x:Name="Participante1Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 1:" VerticalAlignment="Center" Margin="10,0,10,0"/>
+                <TextBox x:Name="Participante1"  
+                         BorderThickness="0" 
+                         TabIndex="2" 
+                         Width="250"
+                         Tag="1"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante1Swatch" Width="20" Height="20" Fill="Green" VerticalAlignment="Center" />
+                    <Button x:Name="Participante1ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="1" Content="..." />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Participante2 -->
+            <StackPanel x:Name="Participante2Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 2:" VerticalAlignment="Center" Margin="10,0,10,0" />
+                <TextBox x:Name="Participante2" 
+                         BorderThickness="0"
+                         TabIndex="3" 
+                         Width="250"
+                         Tag="2"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante2Swatch" Width="20" Height="20" Fill="MediumBlue" VerticalAlignment="Center" />
+                    <Button x:Name="Participante2ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="2" Content="..." />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Participante3 -->
+            <StackPanel x:Name="Participante3Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 3:" VerticalAlignment="Center" Margin="10,0,10,0" />
+                <TextBox x:Name="Participante3"  
+                         BorderThickness="0" 
+                         TabIndex="4" 
+                         Width="250"
+                         Tag="3"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante3Swatch" Width="20" Height="20" Fill="Purple" VerticalAlignment="Center" />
+                    <Button x:Name="Participante3ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="3" Content="..." />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Participante4 -->
+            <StackPanel x:Name="Participante4Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 4:" VerticalAlignment="Center" Margin="10,0,10,0" />
+                <TextBox x:Name="Participante4" 
+                         BorderThickness="0" 
+                         TabIndex="5" 
+                         Width="250"
+                         Tag="4"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante4Swatch" Width="20" Height="20" Fill="Firebrick" VerticalAlignment="Center" />
+                    <Button x:Name="Participante4ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="4" Content="..." />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Participante5 -->
+            <StackPanel x:Name="Participante5Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 5:" VerticalAlignment="Center" Margin="10,0,10,0" />
+                <TextBox x:Name="Participante5" 
+                         BorderThickness="0"
+                         TabIndex="13" 
+                         Width="250"
+                         Tag="5"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante5Swatch" Width="20" Height="20" Fill="MediumVioletRed" VerticalAlignment="Center" />
+                    <Button x:Name="Participante5ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="5" Content="..." />
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Participante6 -->
+            <StackPanel x:Name="Participante6Stack" Orientation="Horizontal" Margin="0,10" CornerRadius="12">
+                <TextBlock Text="Participante 6:" VerticalAlignment="Center" Margin="10,0,10,0" />
+                <TextBox x:Name="Participante6" 
+                         BorderThickness="0"
+                         TabIndex="15" 
+                         Width="250"
+                         Tag="6"
+                         TextChanged="Participate_TextChanged"/>
+                <StackPanel Orientation="Horizontal" Margin="10,0">
+                    <Ellipse x:Name="Participante6Swatch" Width="20" Height="20" Fill="DarkSeaGreen" VerticalAlignment="Center" />
+                    <Button x:Name="Participante6ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="6" Content="..." />
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- IniciarJuego en la esquina inferior derecha -->
+        <Button x:Name="IniciarJuego"
+                Grid.Row="1"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Bottom"
+                Click="IniciarJuego_Click"
+                PointerEntered="IniciarJuego_PointerEntered"
+                PointerExited="IniciarJuego_PointerExited"
+                Margin="0,10"
+                BorderThickness="0">
+            <Border x:Name="StartBorder" Background="Transparent" CornerRadius="6" Padding="8">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                    <Image x:Name="StartIcon" Width="24" Height="24" Source="ms-appx:///Assets/start.png" Stretch="Uniform"/>
+                </StackPanel>
+            </Border>
+            
+        </Button>
+    </Grid>
+</Window>

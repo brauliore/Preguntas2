@@ -1,0 +1,1248 @@
+[
+	{
+		"Nombre": "Libros",
+		"Frase": "El mundo es un libro y aquellos que no viajan solo leen una página.",
+		"Color": "Green",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Quién es el autor de la tragedia 'Romeo y Julieta'?",
+				"Imagen": "romeoyjulieta.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Charles Dickens",
+					"OpcionB": "William Shakespeare",
+					"OpcionC": "Oscar Wilde",
+					"OpcionD": "Victor Hugo"
+				},
+				"Pista": "Empieza con W",
+				"RespuestaCorrecta": "William Shakespeare",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió 'Cien años de soledad'?",
+				"Imagen": "cienanosdesoledad.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Mario Vargas Llosa",
+					"OpcionB": "Gabriel García Márquez",
+					"OpcionC": "Julio Cortázar",
+					"OpcionD": "Isabel Allende"
+				},
+				"Pista": "Empieza con G",
+				"RespuestaCorrecta": "Gabriel García Márquez",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el libro más vendido de la historia después de la Biblia?",
+				"Imagen": "migueldecervantes.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Don Quijote de la Mancha",
+					"OpcionB": "Historia de dos ciudades",
+					"OpcionC": "El Principito",
+					"OpcionD": "El Señor de los Anillos"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Don Quijote de la Mancha",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el protagonista de 'Señor de los anillos'?",
+				"Imagen": "frodo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Aragorn",
+					"OpcionB": "Frodo",
+					"OpcionC": "Gandalf",
+					"OpcionD": "Sauron"
+				},
+				"Pista": "Empieza con F",
+				"RespuestaCorrecta": "Frodo",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué famoso detective vive en el 221B de Baker Street?",
+				"Imagen": "221b.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Hercule Poirot",
+					"OpcionB": "Sherlock Holmes",
+					"OpcionC": "Arsène Lupin",
+					"OpcionD": "Sam Spade"
+				},
+				"Pista": "Empieza con S",
+				"RespuestaCorrecta": "Sherlock Holmes",
+				"Valor": 300
+			},		
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del capitán del Nautilus en 'Veinte mil leguas de viaje submarino'?",
+				"Imagen": "submarino.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Capitán Ahab",
+					"OpcionB": "Capitán Hook",
+					"OpcionC": "Capitán Nemo",
+					"OpcionD": "Capitán Haddock"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "Capitán Nemo",
+				"Valor": 350
+			},	
+			{
+				"PreguntaPrincipal": "¿Quién es el autor de 'El código Da Vinci'?",
+				"Imagen": "codigo.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Stephen King",
+					"OpcionB": "John Grisham",
+					"OpcionC": "Dan Brown",
+					"OpcionD": "James Patterson"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dan Brown",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió 'El Principito'?",
+				"Imagen": "elprincipito.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Antoine de Saint-Exupéry",
+					"OpcionB": "Jean-Paul Sartre",
+					"OpcionC": "Albert Camus",
+					"OpcionD": "Marcel Proust"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Antoine de Saint-Exupéry",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió 'Moby Dick'?",
+				"Imagen": "mobydick.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Mark Twain",
+					"OpcionB": "Herman Melville",
+					"OpcionC": "Jack London",
+					"OpcionD": "Edgar Allan Poe"
+				},
+				"Pista": "Empieza con H",
+				"RespuestaCorrecta": "Herman Melville",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es la autora de 'Orgullo y Prejuicio'?",
+				"Imagen": "orgullo_y_prejuicio.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Charlotte Brontë",
+					"OpcionB": "Emily Brontë",
+					"OpcionC": "Jane Austen",
+					"OpcionD": "Mary Shelley"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Jane Austen",
+				"Valor": 550
+			}
+			
+		]
+	},
+	{
+		"Nombre": "Cine y TV",
+		"Frase": "¡Luces, cámara, acción!",
+		"Color": "Orange",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Qué película de James Cameron muestra a seres azules en el planeta Pandora?¿Qué película de James Cameron muestra a seres azules en el planeta Pandora?",
+				"Imagen": "avatar.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Titanic",
+					"OpcionB": "Avatar",
+					"OpcionC": "Aliens",
+					"OpcionD": "Terminator"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Avatar",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el protagonista de la serie 'Breaking Bad' que se convierte en Heisenberg?",
+				"Imagen": "walterwhite.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Jesse Pinkman",
+					"OpcionB": "Saul Goodman",
+					"OpcionC": "Walter White",
+					"OpcionD": "Hank Schrader"
+				},
+				"Pista": "Empieza con W",
+				"RespuestaCorrecta": "Walter White",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿En la saga de 'Harry Potter', cómo se llama el elfo doméstico que sirve a la familia Malfoy?",
+				"Imagen": "dobby.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Kreacher",
+					"OpcionB": "Winky",
+					"OpcionC": "Dobby",
+					"OpcionD": "Griphook"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dobby",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es la serie de Netflix donde un grupo de personas realiza un atraco a la Fábrica de Moneda y Timbre?",
+				"Imagen": "casadepapel.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Élite",
+					"OpcionB": "La Casa de Papel",
+					"OpcionC": "Vis a Vis",
+					"OpcionD": "Lupin"
+				},
+				"Pista": "Empieza con L",
+				"RespuestaCorrecta": "La Casa de Papel",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Nombre del antagonista de la película de terror 'It'?",
+				"Imagen": "it.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Scream",
+					"OpcionB": "Art",
+					"OpcionC": "Clown",
+					"OpcionD": "Pennywise"
+				},
+				"Pista": "Empieza con P",
+				"RespuestaCorrecta": "Pennywise",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Quién dirigió la película de ciencia ficción 'Inception' (Origen)?",
+				"Imagen": "inception.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Steven Spielberg",
+					"OpcionB": "Quentin Tarantino",
+					"OpcionC": "Christopher Nolan",
+					"OpcionD": "Martin Scorsese"
+				},
+				"Pista": "También dirigió la trilogía de Batman.",
+				"RespuestaCorrecta": "Christopher Nolan",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Quién interpretó al Joker en la película 'The Dark Knight' (2008)?",
+				"Imagen": "thedarkknight.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Joaquin Phoenix",
+					"OpcionB": "Jared Leto",
+					"OpcionC": "Heath Ledger",
+					"OpcionD": "Jack Nicholson"
+				},
+				"Pista": "Ganó un Oscar póstumo por este papel.",
+				"RespuestaCorrecta": "Heath Ledger",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿En 'Juego de Tronos', cómo se llama la 'Madre de Dragones'?",
+				"Imagen": "gameofthrones.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cersei Lannister",
+					"OpcionB": "Arya Stark",
+					"OpcionC": "Daenerys Targaryen",
+					"OpcionD": "Sansa Stark"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Daenerys Targaryen",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿En 'The Shining', cuál es el nombre del hotel donde se hospeda la familia Torrance?",
+				"Imagen": "theshining.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Bates Motel",
+					"OpcionB": "Overlook Hotel",
+					"OpcionC": "Hotel Earle",
+					"OpcionD": "Grand Budapest"
+				},
+				"Pista": "Empieza con O.",
+				"RespuestaCorrecta": "Overlook Hotel",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la única superviviente del Nostromo en 'Alien'?",
+				"Imagen": "alien.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sarah Connor",
+					"OpcionB": "Ellen Ripley",
+					"OpcionC": "Laurie Strode",
+					"OpcionD": "Princess Leia"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Ellen Ripley",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Música Mundial",
+		"Frase": "Sin la música, la vida sería un error.",
+		"Color": "Turquoise",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Qué banda británica lanzó la famosa canción 'Bohemian Rhapsody'?",
+				"Imagen": "BohemianRhapsodyMuppet.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "The Beatles",
+					"OpcionB": "Queen",
+					"OpcionC": "Pink Floyd",
+					"OpcionD": "Led Zeppelin"
+				},
+				"Pista": "Empieza con Q",
+				"RespuestaCorrecta": "Queen",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Quién canta el éxito 'Rolling in the Deep'?",
+				"Imagen": "SetFireToTheRain.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Duffy",
+					"OpcionB": "Amy Winehouse",
+					"OpcionC": "Adele",
+					"OpcionD": "Sia"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Adele",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Qué grupo sueco ganó Eurovisión con la canción 'Waterloo' y cantó 'Dancing Queen'?",
+				"Imagen": "DancingQueen.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "A-ha",
+					"OpcionB": "Roxette",
+					"OpcionC": "ABBA",
+					"OpcionD": "Ace of Base"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "ABBA",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué cantante interpretó 'I Will Always Love You' para la película 'El Guardaespaldas'?",
+				"Imagen": "ELGUARDAESPALDAS.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Celine Dion",
+					"OpcionB": "Mariah Carey",
+					"OpcionC": "Whitney Houston",
+					"OpcionD": "Aretha Franklin"
+				},
+				"Pista": "Empieza con W",
+				"RespuestaCorrecta": "Whitney Houston",
+				"Valor": 250
+			},
+			
+			{
+				"PreguntaPrincipal": "¿Qué canción de Michael Jackson presenta el famoso baile 'Moonwalk' por primera vez?",
+				"Imagen": "MichaelJacksonThriller.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Beat It",
+					"OpcionB": "Smooth Criminal",
+					"OpcionC": "Billie Jean",
+					"OpcionD": "Bad"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Billie Jean",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la canción más famosa del grupo de grunge Nirvana?",
+				"Imagen": "nirvana.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Come as You Are",
+					"OpcionB": "Lithium",
+					"OpcionC": "Smells Like Teen Spirit",
+					"OpcionD": "In Bloom"
+				},
+				"Pista": "Empieza con S",
+				"RespuestaCorrecta": "Smells Like Teen Spirit",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Qué rapero lanzó el éxito 'Lose Yourself'?",
+				"Imagen": "Peli3.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Snoop Dogg",
+					"OpcionB": "Jay-Z",
+					"OpcionC": "Eminem",
+					"OpcionD": "Dr. Dre"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Eminem",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué canción de Frank Sinatra es famosa por su letra sobre vivir bajo los propios términos?",
+				"Imagen": "FrankSinatraLetItSnow.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "New York, New York",
+					"OpcionB": "My Way",
+					"OpcionC": "Fly Me to the Moon",
+					"OpcionD": "Strangers in the Night"
+				},
+				"Pista": "Empieza con M",
+				"RespuestaCorrecta": "My Way",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es el autor de la famosa canción 'Hallelujah', versionada por Jeff Buckley?",
+				"Imagen": "ShrekEscenaHallelujah.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Bob Dylan",
+					"OpcionB": "Leonard Cohen",
+					"OpcionC": "Neil Young",
+					"OpcionD": "Paul Simon"
+				},
+				"Pista": "Empieza con L",
+				"RespuestaCorrecta": "Leonard Cohen",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Quién cantó la icónica canción francesa 'La Vie en Rose'?",
+				"Imagen": "Lavieenrose.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Dalida",
+					"OpcionB": "Edith Piaf",
+					"OpcionC": "Charles Aznavour",
+					"OpcionD": "Carla Bruni"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Edith Piaf",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Marvel",
+		"Frase": "¡Vengadores, unidos!",
+		"Color": "Blue",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre real del millonario que construye la armadura de Iron Man?",
+				"Imagen": "ironman.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Bruce Banner",
+					"OpcionB": "Tony Stark",
+					"OpcionC": "Steve Rogers",
+					"OpcionD": "Peter Parker"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Tony Stark",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿De qué material está hecho el escudo del Capitán América?",
+				"Imagen": "CapShield.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Adamantium",
+					"OpcionB": "Acero",
+					"OpcionC": "Vibranium",
+					"OpcionD": "Kryptonita"
+				},
+				"Pista": "Empieza con V",
+				"RespuestaCorrecta": "Vibranium",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el reino de donde proviene el dios del trueno, Thor?",
+				"Imagen": "Asgard.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sakaar",
+					"OpcionB": "Xandar",
+					"OpcionC": "Asgard",
+					"OpcionD": "Midgard"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Asgard",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es el titán que busca las seis Gemas del Infinito?",
+				"Imagen": "guanteletegemas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Loki",
+					"OpcionB": "Ultron",
+					"OpcionC": "Thanos",
+					"OpcionD": "Kang"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Thanos",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del país oculto gobernado por Black Panther?",
+				"Imagen": "wakanda.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sokovia",
+					"OpcionB": "Latveria",
+					"OpcionC": "Wakanda",
+					"OpcionD": "Genosha"
+				},
+				"Pista": "Empieza con W",
+				"RespuestaCorrecta": "Wakanda",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre real de la espía conocida como Viuda Negra?",
+				"Imagen": "blackwidow.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Wanda Maximoff",
+					"OpcionB": "Carol Danvers",
+					"OpcionC": "Natasha Romanoff",
+					"OpcionD": "Peggy Carter"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "Natasha Romanoff",
+				"Valor": 350
+			},	
+			{
+				"PreguntaPrincipal": "¿Qué gema del infinito le da sus poderes a Visión?",
+				"Imagen": "vision.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Gema del Poder",
+					"OpcionB": "Gema del Tiempo",
+					"OpcionC": "Gema de la Mente",
+					"OpcionD": "Gema del Espacio"
+				},
+				"Pista": "Empieza con G",
+				"RespuestaCorrecta": "Gema de la Mente",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre completo del mejor amigo de Steve Rogers que fue capturado por Hydra?",
+				"Imagen": "hydra.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sam Wilson",
+					"OpcionB": "Clint Barton",
+					"OpcionC": "Bucky Barnes",
+					"OpcionD": "James Rhodes"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Bucky Barnes",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el planeta natal de Thanos?",
+				"Imagen": "thanos.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ego",
+					"OpcionB": "Hala",
+					"OpcionC": "Titán",
+					"OpcionD": "Knowhere"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Titán",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la hermana de T'Challa(Black Panter) experta en tecnología?",
+				"Imagen": "shuri.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Okoye",
+					"OpcionB": "Nakia",
+					"OpcionC": "Shuri",
+					"OpcionD": "Ramonda"
+				},
+				"Pista": "Empieza con S",
+				"RespuestaCorrecta": "Shuri",
+				"Valor": 550
+			}
+			
+			
+		]
+	},
+	{
+		"Nombre": "DC Comics",
+		"Frase": "¡En el día más brillante, en la noche más oscura!",
+		"Color": "Purple",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es la identidad secreta de Batman?",
+				"Imagen": "batman.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Clark Kent",
+					"OpcionB": "Bruce Wayne",
+					"OpcionC": "Barry Allen",
+					"OpcionD": "Hal Jordan"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Bruce Wayne",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del planeta natal de Superman?",
+				"Imagen": "superman.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Krypton",
+					"OpcionB": "Marte",
+					"OpcionC": "Oa",
+					"OpcionD": "Apokolips"
+				},
+				"Pista": "Empieza con K",
+				"RespuestaCorrecta": "Krypton",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es el archienemigo de Superman?",
+				"Imagen": "lexluthor.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "General Zod",
+					"OpcionB": "Brainiac",
+					"OpcionC": "Lex Luthor",
+					"OpcionD": "Doomsday"
+				},
+				"Pista": "Empieza con L",
+				"RespuestaCorrecta": "Lex Luthor",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es el mayordomo y figura paterna de Bruce Wayne?",
+				"Imagen": "alfredpennyworth.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Jarvis",
+					"OpcionB": "Alfred Pennyworth",
+					"OpcionC": "Lucius Fox",
+					"OpcionD": "Jim Gordon"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Alfred Pennyworth",
+				"Valor": 250
+			},		
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el alter ego de Flash más conocido?",
+				"Imagen": "barryallen.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Wally West",
+					"OpcionB": "Jay Garrick",
+					"OpcionC": "Barry Allen",
+					"OpcionD": "Bart Allen"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Barry Allen",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué villano es conocido por su obsesión con el azar y el uso de una moneda?",
+				"Imagen": "doscaras.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "El Pingüino",
+					"OpcionB": "Dos Caras",
+					"OpcionC": "Enigma",
+					"OpcionD": "Bane"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dos Caras",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la inteligencia artificial y centro de mando de la Liga de la Justicia?",
+				"Imagen": "watchtower.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Baticomputadora",
+					"OpcionB": "Hermano Ojo",
+					"OpcionC": "Cyborg",
+					"OpcionD": "La Atalaya"
+				},
+				"Pista": "Empieza con L",
+				"RespuestaCorrecta": "La Atalaya",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿De qué isla es originaria Wonder Woman?",
+				"Imagen": "themyscira.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Atlantis",
+					"OpcionB": "Themyscira",
+					"OpcionC": "Argo",
+					"OpcionD": "Gotham"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Themyscira",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué heroína es experta en artes marciales y posee un 'grito sónico'?",
+				"Imagen": "blackCanary.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Batgirl",
+					"OpcionB": "Black Canary",
+					"OpcionC": "Huntress",
+					"OpcionD": "Katana"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Black Canary",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el primer Robin que luego se convierte en Nightwing?",
+				"Imagen": "dickgrayson.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Jason Todd",
+					"OpcionB": "Tim Drake",
+					"OpcionC": "Dick Grayson",
+					"OpcionD": "Damian Wayne"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dick Grayson",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Disney Pixar",
+		"Frase": "¡Hasta el infinito y más allá!",
+		"Color": "Pink",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el monstruo verde de un solo ojo y mejor amigo de Sulley en 'Monsters, Inc.'?",
+				"Imagen": "mike-wazowski.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Randall Boggs",
+					"OpcionB": "Mike Wazowski",
+					"OpcionC": "Roz",
+					"OpcionD": "George Sanderson"
+				},
+				"Pista": "Empieza con M",
+				"RespuestaCorrecta": "Mike Wazowski",
+				"Valor": 100
+			},			
+			{
+				"PreguntaPrincipal": "¿Cuál es la nueva emoción naranja que llega a la mente de Riley en 'Intensa-Mente 2'?",
+				"Imagen": "ansiedad-intensamente.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Envidia",
+					"OpcionB": "Vergüenza",
+					"OpcionC": "Ansiedad",
+					"OpcionD": "Ennui (Aburrimiento)"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Ansiedad",
+				"Valor": 150
+			},
+			
+			{
+				"PreguntaPrincipal": "¿Qué número lleva el Rayo McQueen en sus costados en la película 'Cars'?",
+				"Imagen": "lightning.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "43",
+					"OpcionB": "51",
+					"OpcionC": "95",
+					"OpcionD": "00"
+				},
+				"Pista": "Es un número menor a 100 que termina en 5",
+				"RespuestaCorrecta": "95",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el superpoder del hijo del medio en 'Los Increíbles'?",
+				"Imagen": "losincreibles.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Invisibilidad",
+					"OpcionB": "Superfuerza",
+					"OpcionC": "Supervelocidad",
+					"OpcionD": "Elasticidad"
+				},
+				"Pista": "Empieza con S",
+				"RespuestaCorrecta": "Supervelocidad",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la pequeña rata que sueña con convertirse en un gran chef francés en 'Ratatouille'?",
+				"Imagen": "remmy.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Emile",
+					"OpcionB": "Remy",
+					"OpcionC": "Django",
+					"OpcionD": "Linguini"
+				},
+				"Pista": "Empieza con R",
+				"RespuestaCorrecta": "Remy",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿A qué destino ficticio viaja Carl Fredricksen en su casa voladora en 'Up'?",
+				"Imagen": "up-house.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cataratas del Iguazú",
+					"OpcionB": "Amazonas",
+					"OpcionC": "Cataratas del Paraíso",
+					"OpcionD": "Machu Picchu"
+				},
+				"Pista": "Empieza con C",
+				"RespuestaCorrecta": "Cataratas del Paraíso",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el oso rosa que lidera a los juguetes en la guardería Sunnyside en 'Toy Story 3'?",
+				"Imagen": "lotso.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Chunk",
+					"OpcionB": "Lotso",
+					"OpcionC": "Twitch",
+					"OpcionD": "Big Baby"
+				},
+				"Pista": "Empieza con L",
+				"RespuestaCorrecta": "Lotso",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el perro Xoloitzcuintle que acompaña a Miguel en la Tierra de los Muertos en 'Coco'?",
+				"Imagen": "dante.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Héctor",
+					"OpcionB": "Dante",
+					"OpcionC": "Pepita",
+					"OpcionD": "Ernesto"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dante",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué instrumento musical toca Joe Gardner, el protagonista de la película 'Soul'?",
+				"Imagen": "joegardner.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Trompeta",
+					"OpcionB": "Saxofón",
+					"OpcionC": "Piano",
+					"OpcionD": "Contrabajo"
+				},
+				"Pista": "Empieza con P",
+				"RespuestaCorrecta": "Piano",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el gato robótico de apoyo emocional que acompaña a Buzz en 'Lightyear'?",
+				"Imagen": "sox.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Rex",
+					"OpcionB": "Sox",
+					"OpcionC": "Zurg",
+					"OpcionD": "Mo"
+				},
+				"Pista": "Empieza con S",
+				"RespuestaCorrecta": "Sox",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Disney Clásicos",
+		"Frase": "Donde los sueños se hacen realidad",
+		"Color": "Red",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál fue el primer largometraje de animación de Disney, estrenado en 1937?",
+				"Imagen": "disney-castle.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Pinocho",
+					"OpcionB": "Blancanieves",
+					"OpcionC": "Fantasía",
+					"OpcionD": "Bambi"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Blancanieves",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el pequeño dragón que actúa como guardián de Mulan?",
+				"Imagen": "mushu.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cri-Kee",
+					"OpcionB": "Mushu",
+					"OpcionC": "Khan",
+					"OpcionD": "Shang"
+				},
+				"Pista": "Empieza con M",
+				"RespuestaCorrecta": "Mushu",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la villana que busca la piel de los cachorros en '101 Dálmatas'?",
+				"Imagen": "CruellaDeVil.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Maléfica",
+					"OpcionB": "Úrsula",
+					"OpcionC": "Cruella de Vil",
+					"OpcionD": "Gothel"
+				},
+				"Pista": "Empieza con C",
+				"RespuestaCorrecta": "Cruella de Vil",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del lugar donde vive Peter Pan?",
+				"Imagen": "neverland.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "País de las Maravillas",
+					"OpcionB": "Arendelle",
+					"OpcionC": "Nunca Jamás",
+					"OpcionD": "Narnia"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "Nunca Jamás",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del hermano malvado del Rey Mufasa en 'El Rey León'?",
+				"Imagen": "scar.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Simba",
+					"OpcionB": "Rafiki",
+					"OpcionC": "Scar",
+					"OpcionD": "Zazú"
+				},
+				"Pista": "Significa 'cicatriz' en inglés.",
+				"RespuestaCorrecta": "Scar",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el oso que enseña a Mowgli 'Lo más vital' en 'El Libro de la Selva'?",
+				"Imagen": "baloo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Bagheera",
+					"OpcionB": "Baloo",
+					"OpcionC": "Shere Khan",
+					"OpcionD": "Akela"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Baloo",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el mono sabio que presenta a Simba ante los animales de la selva?",
+				"Imagen": "Rafiki.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Pumba",
+					"OpcionB": "Timón",
+					"OpcionC": "Rafiki",
+					"OpcionD": "Zazú"
+				},
+				"Pista": "Empieza con R",
+				"RespuestaCorrecta": "Rafiki",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre del entrenador de Hércules que es un mitad hombre, mitad cabra?",
+				"Imagen": "filoctetes.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Filoctetes (Phil)",
+					"OpcionB": "Pegaso",
+					"OpcionC": "Zeus",
+					"OpcionD": "Pánico"
+				},
+				"Pista": "Empieza con F",
+				"RespuestaCorrecta": "Filoctetes (Phil)",
+				"Valor": 450
+			},
+			
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el gato de sonrisa misteriosa en 'Alicia en el País de las Maravillas'?",
+				"Imagen": "gato-cheshire.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Fígaro",
+					"OpcionB": "Gato de Cheshire",
+					"OpcionC": "Lucifer",
+					"OpcionD": "Oliver"
+				},
+				"Pista": "Empieza con G",
+				"RespuestaCorrecta": "Gato de Cheshire",
+				"Valor": 500
+			},
+			
+			{
+				"PreguntaPrincipal": "¿Cómo se llama la gorila que adopta a Tarzán como su hijo?",
+				"Imagen": "kala.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Terk",
+					"OpcionB": "Kala",
+					"OpcionC": "Jane",
+					"OpcionD": "Kerchak"
+				},
+				"Pista": "Empieza con K",
+				"RespuestaCorrecta": "Kala",
+				"Valor": 550
+			}
+			
+			
+			
+		]
+	},
+	{
+		"Nombre": "Estrellas de Hollywood",
+		"Frase": "Detrás de cada gran papel, hay una estrella inolvidable.",
+		"Color": "Orange",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Qué actor protagonizó la saga 'Misión Imposible' y es conocido por hacer sus propias acrobacias?",
+				"Imagen": "MissionImpossible.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Brad Pitt",
+					"OpcionB": "Tom Cruise",
+					"OpcionC": "Will Smith",
+					"OpcionD": "Keanu Reeves"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Tom Cruise",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Quién interpretó a Jack Sparrow en la franquicia 'Piratas del Caribe'?",
+				"Imagen": "piratasdelcaribe.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Orlando Bloom",
+					"OpcionB": "Johnny Depp",
+					"OpcionC": "Javier Bardem",
+					"OpcionD": "Hugh Jackman"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Johnny Depp",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor es famoso por su papel de Neo en 'The Matrix' y John Wick?",
+				"Imagen": "matrix.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Keanu Reeves",
+					"OpcionB": "Christian Bale",
+					"OpcionC": "Jason Statham",
+					"OpcionD": "Nicolas Cage"
+				},
+				"Pista": "Empieza con K",
+				"RespuestaCorrecta": "Keanu Reeves",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor dio vida al Joker en la película de 2019 y ganó el Oscar a Mejor Actor?",
+				"Imagen": "joker.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Heath Ledger",
+					"OpcionB": "Jared Leto",
+					"OpcionC": "Joaquin Phoenix",
+					"OpcionD": "Jack Nicholson"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Joaquin Phoenix",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz es conocida por interpretar a Hermione Granger en la saga de 'Harry Potter'?",
+				"Imagen": "harrypotter.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Saoirse Ronan",
+					"OpcionB": "Elle Fanning",
+					"OpcionC": "Emma Watson",
+					"OpcionD": "Dakota Fanning"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Emma Watson",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ganó un Oscar por su papel como Mia en el musical 'La La Land'?",
+				"Imagen": "La_La_Land.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Emma Stone",
+					"OpcionB": "Jennifer Lawrence",
+					"OpcionC": "Scarlett Johansson",
+					"OpcionD": "Anne Hathaway"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Emma Stone",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ostenta el récord de más nominaciones al Oscar en la historia?",
+				"Imagen": "oscars.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cate Blanchett",
+					"OpcionB": "Meryl Streep",
+					"OpcionC": "Judi Dench",
+					"OpcionD": "Viola Davis"
+				},
+				"Pista": "Coprotagonista del Diablo viste a la moda",
+				"RespuestaCorrecta": "Meryl Streep",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ganó el Oscar por su papel en 'Black Swan' (El cisne negro)?",
+				"Imagen": "blackswan.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Mila Kunis",
+					"OpcionB": "Natalie Portman",
+					"OpcionC": "Keira Knightley",
+					"OpcionD": "Amy Adams"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "Natalie Portman",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor interpretó a Cyclops en las películas de 'X-Men'?",
+				"Imagen": "cyclops.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Tom Welling",
+					"OpcionB": "James Marsden",
+					"OpcionC": "Tom Hardy",
+					"OpcionD": "Chris Pine"
+				},
+				"Pista": "Empieza con H",
+				"RespuestaCorrecta": "James Marsden",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor dio vida a Peeta Mellark en la saga 'Los Juegos del Hambre'?",
+				"Imagen": "peetamellark.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Josh Hutcherson",
+					"OpcionB": "Alexander Lugwig",
+					"OpcionC": "Stanly Tucci",
+					"OpcionD": "Sam Claflin"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Josh Hutcherson",
+				"Valor": 550
+			}
+
+		]
+	},
+	{
+		"Nombre": "Nueva Categoria muy grande",
+		"Frase": "Detrás de cada gran papel, hay una estrella inolvidable.",
+		"Color": "Yellow",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Qué actor protagonizó la saga 'Misión Imposible' y es conocido por hacer sus propias acrobacias?",
+				"Imagen": "MissionImpossible.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Brad Pitt",
+					"OpcionB": "Tom Cruise",
+					"OpcionC": "Will Smith",
+					"OpcionD": "Keanu Reeves"
+				},
+				"Pista": "Empieza con T",
+				"RespuestaCorrecta": "Tom Cruise",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Quién interpretó a Jack Sparrow en la franquicia 'Piratas del Caribe'?",
+				"Imagen": "piratasdelcaribe.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Orlando Bloom",
+					"OpcionB": "Johnny Depp",
+					"OpcionC": "Javier Bardem",
+					"OpcionD": "Hugh Jackman"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Johnny Depp",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor es famoso por su papel de Neo en 'The Matrix' y John Wick?",
+				"Imagen": "matrix.jpeg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Keanu Reeves",
+					"OpcionB": "Christian Bale",
+					"OpcionC": "Jason Statham",
+					"OpcionD": "Nicolas Cage"
+				},
+				"Pista": "Empieza con K",
+				"RespuestaCorrecta": "Keanu Reeves",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor dio vida al Joker en la película de 2019 y ganó el Oscar a Mejor Actor?",
+				"Imagen": "joker.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Heath Ledger",
+					"OpcionB": "Jared Leto",
+					"OpcionC": "Joaquin Phoenix",
+					"OpcionD": "Jack Nicholson"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Joaquin Phoenix",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz es conocida por interpretar a Hermione Granger en la saga de 'Harry Potter'?",
+				"Imagen": "harrypotter.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Saoirse Ronan",
+					"OpcionB": "Elle Fanning",
+					"OpcionC": "Emma Watson",
+					"OpcionD": "Dakota Fanning"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Emma Watson",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ganó un Oscar por su papel como Mia en el musical 'La La Land'?",
+				"Imagen": "La_La_Land.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Emma Stone",
+					"OpcionB": "Jennifer Lawrence",
+					"OpcionC": "Scarlett Johansson",
+					"OpcionD": "Anne Hathaway"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Emma Stone",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ostenta el récord de más nominaciones al Oscar en la historia?",
+				"Imagen": "oscars.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cate Blanchett",
+					"OpcionB": "Meryl Streep",
+					"OpcionC": "Judi Dench",
+					"OpcionD": "Viola Davis"
+				},
+				"Pista": "Coprotagonista del Diablo viste a la moda",
+				"RespuestaCorrecta": "Meryl Streep",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actriz ganó el Oscar por su papel en 'Black Swan' (El cisne negro)?",
+				"Imagen": "blackswan.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Mila Kunis",
+					"OpcionB": "Natalie Portman",
+					"OpcionC": "Keira Knightley",
+					"OpcionD": "Amy Adams"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "Natalie Portman",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor interpretó a Cyclops en las películas de 'X-Men'?",
+				"Imagen": "cyclops.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Tom Welling",
+					"OpcionB": "James Marsden",
+					"OpcionC": "Tom Hardy",
+					"OpcionD": "Chris Pine"
+				},
+				"Pista": "Empieza con H",
+				"RespuestaCorrecta": "James Marsden",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué actor dio vida a Peeta Mellark en la saga 'Los Juegos del Hambre'?",
+				"Imagen": "peetamellark.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Josh Hutcherson",
+					"OpcionB": "Alexander Lugwig",
+					"OpcionC": "Stanly Tucci",
+					"OpcionD": "Sam Claflin"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Josh Hutcherson",
+				"Valor": 550
+			}
+
+		]
+	}
+	
+]

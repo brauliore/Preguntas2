@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Preguntas2.0 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Preguntas2.0 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
