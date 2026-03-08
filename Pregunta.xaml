@@ -62,17 +62,24 @@
 
         <!-- Bottom action buttons -->
         <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10" Spacing="8">
-            <Button x:Name="BotonMostrarOpciones" Content="MostrarOpciones" Background="PowderBlue" Foreground="Navy" Click="MostrarOpciones_Click" />
-            <Button x:Name="BotonSkipPregunta" Content="Skip Pregunta" Background="PowderBlue" Foreground="Navy" Click="SkipPregunta_Click" />
-            <Button x:Name="BotonRobarPregunta" Click="RobarPregunta_Click">
-                <Border x:Name="StartBorder" Background="Transparent">
-                    <!--<StackPanel Orientation="Horizontal" VerticalAlignment="Center">-->
-                        <Image x:Name="StartIcon" Width="180" Height="98" Source="ms-appx:///Assets/PruebaRobarPregunta1.png" Stretch="UniformToFill"/>
-                    <!--</StackPanel>-->
-                </Border>
-            </Button>
-            <Button x:Name="BotonCincuentaCincuenta" Content="50/50" Background="PowderBlue" Foreground="Navy" Click="CincuentaCincuenta_Click"  />
-            <Button x:Name="BotonPista" Content="Pista" Background="PowderBlue" Foreground="Navy" Width="160" Height="80" Click="Pista_Click" />
+            <Button Content="   Robar&#x0a;Pregunta" x:Name="BotonRobarPregunta" Click="RobarPregunta_Click" Background="Transparent" Foreground="Cyan" BorderBrush="Cyan" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+            <Button Content="   Mostrar&#x0a;Opciones" x:Name="BotonMostrarOpciones" Click="MostrarOpciones_Click" Background="Transparent" Foreground="MediumPurple" BorderBrush="MediumPurple" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="-20,-10,0,0">
+                <InfoBadge x:Name="MostrarPreguntaCount" Background="Red" Foreground="White" />
+            </Viewbox>
+            <Button Content="     Skip&#x0a;Pregunta" x:Name="BotonSkipPregunta" Click="SkipPregunta_Click" Background="Transparent" Foreground="Yellow" BorderBrush="Yellow" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="-20,-10,0,0">
+                <InfoBadge x:Name="SkipPreguntaCount" Background="Red" Foreground="White" />
+            </Viewbox>
+            <Button Content="50 / 50" x:Name="BotonCincuentaCincuenta" Height="100" Click="CincuentaCincuenta_Click" Background="Transparent" Foreground="Magenta" BorderBrush="Magenta" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="-20,-10,0,0">
+                <InfoBadge x:Name="CincuentaCincuentaCount" Background="Red" Foreground="White" />
+            </Viewbox>
+            <Button Content="Pista" x:Name="BotonPista" Height="100" Click="Pista_Click"  Background="Transparent" Foreground="Orange" BorderBrush="Orange" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="-20,-10,0,0">
+                <InfoBadge x:Name="PistaCount" Background="Red" Foreground="White" />
+            </Viewbox>
+
         </StackPanel>
 
         <StackPanel Grid.Row="4" Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,50,20,0">

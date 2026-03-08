@@ -1,3 +1,4 @@
+using Microsoft.UI;
 using Microsoft.UI.Windowing;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
@@ -9,10 +10,12 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
+using System.Numerics;
 using System.Threading.Tasks;
 using Windows.Media.Core;
 using Windows.Media.Playback;
 using Windows.Storage;
+using Windows.UI;
 using Windows.UI.Core.AnimationMetrics;
 using WinRT.Interop;
 
@@ -179,10 +182,10 @@ namespace Preguntas2._0
             Jugador.Text = _participanteActual.Nombre;
             ValorPregunta.Text = _valorPregunta.ToString();
 
-            BotonCincuentaCincuenta.Content += "(" + _participanteActual.Comodines["50/50"] + ")";
-            BotonMostrarOpciones.Content += "(" + _participanteActual.Comodines["Ver Opciones"] + ")";
-            BotonSkipPregunta.Content += "(" + _participanteActual.Comodines["Skip Pregunta"] + ")";
-            BotonPista.Content += "(" + _participanteActual.Comodines["Pista"] + ")";
+            MostrarPreguntaCount.Value = _participanteActual.Comodines["Ver Opciones"];
+            SkipPreguntaCount.Value = _participanteActual.Comodines["Skip Pregunta"];
+            CincuentaCincuentaCount.Value = _participanteActual.Comodines["50/50"];
+            PistaCount.Value = _participanteActual.Comodines["Pista"];
 
             if (_participanteActual.Comodines["50/50"] == 0)
             {
@@ -201,7 +204,39 @@ namespace Preguntas2._0
                 BotonPista.IsEnabled = false;
             }
 
+            ApplyNeonGlow(BotonRobarPregunta, Colors.Cyan);
+            ApplyNeonGlow(BotonCincuentaCincuenta, Colors.Magenta);
+            ApplyNeonGlow(BotonMostrarOpciones, Colors.MediumPurple);
+            ApplyNeonGlow(BotonPista, Colors.Orange);
+            ApplyNeonGlow(BotonSkipPregunta, Colors.LightYellow);
+        }
 
+        private void ApplyNeonGlow(Button neonButton, Color color)
+        {
+            // 1. Obtenemos el "Visual" del botón (la capa de renderizado)
+            var buttonVisual = ElementCompositionPreview.GetElementVisual(neonButton);
+            var compositor = buttonVisual.Compositor;
+
+            // 2. Creamos la sombra de color
+            var dropShadow = compositor.CreateDropShadow();
+
+            dropShadow.Color = color; // Color del neón
+            dropShadow.BlurRadius = 85;   // Qué tan difuso es el brillo
+            dropShadow.Opacity = 0.5f;    // Intensidad
+            dropShadow.Offset = new Vector3(0, 0, 0); // Centrado detrás del botón            
+
+            // 3. Creamos un SpriteVisual para sostener la sombra
+            var shadowVisual = compositor.CreateSpriteVisual();
+            shadowVisual.Shadow = dropShadow;
+
+
+            // 4. Hacemos que la sombra tenga el mismo tamaño que el botón
+            var bindSizeAnimation = compositor.CreateExpressionAnimation("hostVisual.Size");
+            bindSizeAnimation.SetReferenceParameter("hostVisual", buttonVisual);
+            shadowVisual.StartAnimation("Size", bindSizeAnimation);
+
+            // 5. Insertamos la sombra debajo del contenido del botón
+            ElementCompositionPreview.SetElementChildVisual(neonButton, shadowVisual);
         }
 
         // Equivalente a FormClosing
@@ -251,7 +286,7 @@ namespace Preguntas2._0
             OpcionD.Visibility = Visibility.Visible;
 
             _participanteActual.Comodines["Ver Opciones"] -= 1;
-            BotonMostrarOpciones.Content = "Ver Opciones (" + _participanteActual.Comodines["Ver Opciones"] + ")";
+            MostrarPreguntaCount.Value = _participanteActual.Comodines["Ver Opciones"];
             BotonMostrarOpciones.IsEnabled = false;
             BotonRobarPregunta.IsEnabled = false;
             BotonCincuentaCincuenta.IsEnabled = false;
@@ -359,7 +394,7 @@ namespace Preguntas2._0
 
 
             _participanteActual.Comodines["50/50"] -= 1;
-            BotonCincuentaCincuenta.Content = "50/50 (" + _participanteActual.Comodines["50/50"] + ")";
+            CincuentaCincuentaCount.Value = _participanteActual.Comodines["50/50"];
             BotonCincuentaCincuenta.IsEnabled = false;
             BotonMostrarOpciones.IsEnabled = false;
             BotonRobarPregunta.IsEnabled = false;
@@ -462,6 +497,7 @@ namespace Preguntas2._0
             //}
             BotonPista.IsEnabled = false;
             _participanteActual.Comodines["Pista"] -= 1;
+            PistaCount.Value = _participanteActual.Comodines["Pista"];
             BotonMostrarOpciones.IsEnabled = false;
         }
         private void MostarOcultarPregunta_Click(object sender, RoutedEventArgs e) 
