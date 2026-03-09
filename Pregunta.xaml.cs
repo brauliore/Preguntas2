@@ -2,7 +2,11 @@ using Microsoft.UI;
 using Microsoft.UI.Windowing;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Xaml.Controls.Primitives;
 using Microsoft.UI.Xaml.Hosting;
+using Microsoft.UI.Xaml.Input;
+using Microsoft.UI.Xaml.Media;
+using Microsoft.UI.Xaml.Media.Animation;
 using Microsoft.UI.Xaml.Media.Imaging;
 using Preguntas.Modelos;
 using System;
@@ -204,14 +208,14 @@ namespace Preguntas2._0
                 BotonPista.IsEnabled = false;
             }
 
-            ApplyNeonGlow(BotonRobarPregunta, Colors.Cyan);
-            ApplyNeonGlow(BotonCincuentaCincuenta, Colors.Magenta);
-            ApplyNeonGlow(BotonMostrarOpciones, Colors.MediumPurple);
-            ApplyNeonGlow(BotonPista, Colors.Orange);
-            ApplyNeonGlow(BotonSkipPregunta, Colors.LightYellow);
+            ApplyNeonGlow(BotonRobarPreguntaShadow, Colors.Yellow);
+            ApplyNeonGlow(BotonMostrarOpcionesShadow, Colors.Magenta);
+            ApplyNeonGlow(BotonSkipPreguntaShadow, Colors.Lime);
+            ApplyNeonGlow(BotonCincuentaCincuentaShadow, Colors.Cyan);
+            ApplyNeonGlow(BotonPistaShadow, Colors.Orange);
         }
 
-        private void ApplyNeonGlow(Button neonButton, Color color)
+        private void ApplyNeonGlow(UIElement neonButton, Color color)
         {
             // 1. Obtenemos el "Visual" del botón (la capa de renderizado)
             var buttonVisual = ElementCompositionPreview.GetElementVisual(neonButton);
@@ -221,8 +225,8 @@ namespace Preguntas2._0
             var dropShadow = compositor.CreateDropShadow();
 
             dropShadow.Color = color; // Color del neón
-            dropShadow.BlurRadius = 85;   // Qué tan difuso es el brillo
-            dropShadow.Opacity = 0.5f;    // Intensidad
+            dropShadow.BlurRadius = 40;   // Qué tan difuso es el brillo
+            dropShadow.Opacity = 0.8f;    // Intensidad
             dropShadow.Offset = new Vector3(0, 0, 0); // Centrado detrás del botón            
 
             // 3. Creamos un SpriteVisual para sostener la sombra
@@ -307,25 +311,7 @@ namespace Preguntas2._0
 
         private async Task MostrarRespuesta()
         {
-            ContentDialog dialog = new ContentDialog
-            {
-                Title = "Respuesta",
-                Content = "La respuesta correcta es:",
-                CloseButtonText = "Cerrar",
-                DefaultButton = ContentDialogButton.Close,
-                XamlRoot = this.Content.XamlRoot
-            };
-
-            // Asignar el texto de la respuesta al contenido del diálogo
-            dialog.Content = new StackPanel
-            {
-                Children =
-                {
-                    new TextBlock { Text = _respuestaCorrecta, Margin = new Thickness(0, 0, 0, 10) }
-                }
-            };
-
-            await dialog.ShowAsync();
+            await MostrarDialogoGiro();
         }
         private async void RespuestaIncorrecta_Click(object sender, RoutedEventArgs e)
         {
@@ -334,6 +320,11 @@ namespace Preguntas2._0
             await MostrarRespuesta();
 
             this.Close();
+        }
+
+        private async void MostrarRespuesta_Click(object sender, RoutedEventArgs e)
+        {
+            await MostrarRespuesta();
         }
         private void CincuentaCincuenta_Click(object sender, RoutedEventArgs e) 
         {
@@ -549,6 +540,90 @@ namespace Preguntas2._0
 
         }
 
+        private void RespuestaIncorrecta_PointerEntered(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // icono hover (agrega Assets/start-hover.png)
+                RespuestaIncorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaIncorrectaFilled96.png"));
+            }
+            catch { }
+
+        }
+
+        private void RespuestaIncorrecta_PointerExited(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // volver al icono normal
+                RespuestaIncorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaIncorrecta96.png"));
+            }
+            catch { }
+
+        }
+
+        private void RespuestaCorrecta_PointerEntered(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // icono hover (agrega Assets/start-hover.png)
+                RespuestaCorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaCorrectaFilled96.png"));
+            }
+            catch { }
+
+        }
+
+        private void RespuestaCorrecta_PointerExited(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // volver al icono normal
+                RespuestaCorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaCorrecta96.png"));
+            }
+            catch { }
+
+        }
+
+        private Task MostrarDialogoGiro()
+        {
+            var tarjeta = new MyFlipCardControl();
+
+            Popup flipPopup = new Popup();
+            flipPopup.XamlRoot = this.Content.XamlRoot;
+            flipPopup.Child = tarjeta;
+
+            // Centrado manual (truco para WinUI 3)
+            flipPopup.HorizontalOffset = (tarjeta.ActualWidth / 2) + 500; // Ancho/2
+            flipPopup.VerticalOffset = (tarjeta.ActualHeight / 2) + 200;   // Alto/2
+
+            var tcs = new TaskCompletionSource<bool>();
+
+            flipPopup.IsOpen = true;
+
+            // Llamamos al giro después de un breve delay para asegurar que el control esté renderizado
+            DispatcherQueue.TryEnqueue(async () =>
+            {
+                try
+                {
+                    await Task.Delay(500);
+                    tarjeta.IniciarGiro();
+                    await Task.Delay(5000);
+                    await tarjeta.DesvanecerYCerrar();
+                }
+                catch
+                {
+                    // ignore errors in the animation sequence
+                }
+                finally
+                {
+                    flipPopup.IsOpen = false;
+                    tcs.TrySetResult(true);
+                }
+            });
+
+            return tcs.Task;
+        }
+        
 
         // Dispose (opcional, para liberar recursos)
         public void Dispose()

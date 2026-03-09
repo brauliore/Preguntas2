@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="Preguntas2._0.MyFlipCardControl"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Preguntas2._0"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid x:Name="CardRoot" Width="1000" Height="600" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Grid.Projection>
+            <PlaneProjection x:Name="CardProjection" x:FieldModifier="public" RotationY="0" />
+        </Grid.Projection>
+
+        <Image x:Name="FrontImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAdelante.png" Stretch="UniformToFill" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+
+        <Image x:Name="BackImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAtras.png" Stretch="Uniform" Visibility="Collapsed" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+            <Image.Projection>
+                <PlaneProjection RotationY="180"/>
+            </Image.Projection>
+        </Image>
+    </Grid>
+</UserControl>

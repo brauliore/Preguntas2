@@ -15,9 +15,14 @@
   </PropertyGroup>
   <ItemGroup>
     <Content Remove="Assets\play.gif" />
+    <Content Remove="Assets\SplashScreen.scale-100.png" />
+    <Content Remove="Assets\SplashScreen.scale-125.png" />
+    <Content Remove="Assets\SplashScreen.scale-150.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Remove="Assets\SplashScreen.scale-400.png" />
     <None Remove="ModificarJugador.xaml" />
+    <None Remove="MyFlipCardControl.xaml" />
     <None Remove="PanelPreguntas.xaml" />
     <None Remove="Pregunta.xaml" />
   </ItemGroup>
@@ -60,6 +65,9 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Update="ModificarJugador.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="MyFlipCardControl.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <None Update="Preguntas.json">

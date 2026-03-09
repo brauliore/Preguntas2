@@ -10,6 +10,10 @@
     mc:Ignorable="d"
     Title="Preguntas2.0">
     <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="ms-appx:///Assets/fondoInicioEsperaJugadores.png" 
+                    Stretch="UniformToFill" />
+        </Grid.Background>
         <Grid.RowDefinitions>
             <RowDefinition Height="*"/>
             <RowDefinition Height="Auto"/>
@@ -107,7 +111,7 @@
                 </StackPanel>
             </StackPanel>
         </StackPanel>
-
+        
         <!-- IniciarJuego en la esquina inferior derecha -->
         <Button x:Name="IniciarJuego"
                 Grid.Row="1"
