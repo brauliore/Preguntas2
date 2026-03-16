@@ -13,12 +13,30 @@
             <PlaneProjection x:Name="CardProjection" x:FieldModifier="public" RotationY="0" />
         </Grid.Projection>
 
-        <Image x:Name="FrontImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAdelante.png" Stretch="UniformToFill" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+        <Image x:Name="FrontImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAdelante.png" Stretch="Uniform" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+        <Grid>
+            <!-- The Image is the bottom layer -->
+            <Image x:Name="BackImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAtras.png" Stretch="Uniform" Visibility="Collapsed" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                <Image.Projection>
+                    <PlaneProjection RotationY="360"/>
+                </Image.Projection>
+            </Image>
 
-        <Image x:Name="BackImage" x:FieldModifier="public" Source="ms-appx:///Assets/RespuestaAtras.png" Stretch="Uniform" Visibility="Collapsed" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
-            <Image.Projection>
-                <PlaneProjection RotationY="180"/>
-            </Image.Projection>
-        </Image>
+            <Grid Height="260" Width="510" Margin="10,0,0,15" >
+                <Rectangle x:FieldModifier="public" x:Name="RespuestaShadow" Height="250" Width="500" />
+                <TextBlock x:Name="TextoRespuesta"
+                           x:FieldModifier="public" 
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           Foreground="White"
+                           FontSize="60"
+                           FontFamily="Super Wonder"
+                           FontWeight="Bold"
+                           TextWrapping="Wrap"/>
+            </Grid>
+            <!-- The TextBlock is the top layer, centered over the image -->
+            
+        </Grid>
+        
     </Grid>
 </UserControl>

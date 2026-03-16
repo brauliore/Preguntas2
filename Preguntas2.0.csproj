@@ -13,19 +13,6 @@
     <EnableMsixTooling>true</EnableMsixTooling>
     <Nullable>enable</Nullable>
   </PropertyGroup>
-  <ItemGroup>
-    <Content Remove="Assets\play.gif" />
-    <Content Remove="Assets\SplashScreen.scale-100.png" />
-    <Content Remove="Assets\SplashScreen.scale-125.png" />
-    <Content Remove="Assets\SplashScreen.scale-150.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Remove="Assets\SplashScreen.scale-400.png" />
-    <None Remove="ModificarJugador.xaml" />
-    <None Remove="MyFlipCardControl.xaml" />
-    <None Remove="PanelPreguntas.xaml" />
-    <None Remove="Pregunta.xaml" />
-  </ItemGroup>
 
   <ItemGroup>
     <Content Include="Assets\SplashScreen.scale-200.png" />
@@ -35,6 +22,9 @@
     <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
     <Content Include="Assets\StoreLogo.png" />
     <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+    <Content Include="Preguntas.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>
@@ -54,27 +44,16 @@
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.7705" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260209005" />
     <PackageReference Include="Microsoft.Xaml.Behaviors.WinUI.Managed" Version="3.0.1" />
+    <PackageReference Include="System.Runtime.Extensions" Version="4.3.1" />
     <PackageReference Include="System.Text.Json" Version="10.0.3" />
     <PackageReference Include="XamlAnimatedGif" Version="2.3.1" />
   </ItemGroup>
   <ItemGroup>
-    <Page Update="PanelPreguntas.xaml">
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Update="Pregunta.xaml">
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Update="ModificarJugador.xaml">
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <Page Update="MyFlipCardControl.xaml">
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-    <None Update="Preguntas.json">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
+	<Content Include="Imagenes\*.*" />
   </ItemGroup>
-
+  <ItemGroup>
+    <None Remove="Preguntas.json" />
+  </ItemGroup>
   <!--
     Defining the "HasPackageAndPublishMenuAddedByProject" property here allows the Solution
     Explorer "Package and Publish" context menu entry to be enabled for this project even if

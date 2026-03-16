@@ -9,6 +9,9 @@
     Title="Pregunta">
 
     <Grid>
+
+
+        
         <Grid.Transitions>
             <EntranceThemeTransition 
             FromHorizontalOffset="50" 
@@ -32,6 +35,9 @@
 
         <!-- Header -->
         <TextBlock x:Name="PreguntaLabel" FontFamily="Super Wonder" Grid.Row="0" Grid.ColumnSpan="3" Text="Pregunta" FontSize="50" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap" />
+
+        <Canvas x:Name="ConfettiCanvas"
+            IsHitTestVisible="False"/>
 
         <!-- Info (left) -->
         <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical" Margin="40,50,0,0">
@@ -61,10 +67,10 @@
         </StackPanel>
 
         <!-- Bottom action buttons -->
-        <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,90,140,0" Spacing="40">
+        <StackPanel Grid.Row="4" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,90,140,30" Spacing="40">
             <Grid Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonRobarPreguntaShadow" Height="120" Width="225" />
-                <Button Content="   Robar&#x0a;Pregunta" x:Name="BotonRobarPregunta" Background="Transparent" Height="105" Width="200" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
+                <Button Content="   Robar&#x0a;Pregunta" x:Name="BotonRobarPregunta" Click="RobarPregunta_Click" Background="Transparent" Height="105" Width="200" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
             </Grid>
             <Grid Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonMostrarOpcionesShadow" Height="120" Width="225" />
@@ -73,20 +79,20 @@
                     <InfoBadge x:Name="MostrarPreguntaCount" Background="Red" Foreground="White" FontFamily="Century Gothic" FontWeight="Bold"/>
                 </Viewbox>
             </Grid>
-            <Grid Height="120" Width="225" >
+            <Grid x:Name="SkipPreguntaGrid" Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonSkipPreguntaShadow" Height="120" Width="225" />
                 <Button Content="     Skip&#x0a;Pregunta" x:Name="BotonSkipPregunta" Height="105" Width="200" Click="SkipPregunta_Click" Background="Transparent" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
-            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,10,0">
+                <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,10,0">
                     <InfoBadge x:Name="SkipPreguntaCount" Background="Red" Foreground="White" FontFamily="Century Gothic" FontWeight="Bold"/>
-            </Viewbox>
-                </Grid>
+                </Viewbox>
+            </Grid>
             <Grid Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonCincuentaCincuentaShadow" Height="120" Width="225" />
                 <Button Content="50 / 50" x:Name="BotonCincuentaCincuenta" Height="105" Width="200" Click="CincuentaCincuenta_Click" Background="Transparent" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
-            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,10,0">
+                <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,10,0">
                     <InfoBadge x:Name="CincuentaCincuentaCount" Background="Red" Foreground="White" FontFamily="Century Gothic" FontWeight="Bold"/>
-            </Viewbox>
-                </Grid>
+                </Viewbox>
+            </Grid>
             <Grid Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonPistaShadow" Height="120" Width="225" />
                 <Button Content="Pista" x:Name="BotonPista" Height="105" Width="200" Click="Pista_Click"  Background="Transparent" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
@@ -97,16 +103,29 @@
 
         </StackPanel>
 
-        <StackPanel Grid.Row="4" Grid.Column="0" Orientation="Vertical" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="30,0,0,100" Spacing="20">
-            <Button x:Name="BotonMostrarRespuesta" Click="MostrarRespuesta_Click" Content="Mostrar Respuesta"></Button>
+        <StackPanel Grid.RowSpan="5" Grid.Column="0" Orientation="Vertical" VerticalAlignment="Bottom" HorizontalAlignment="Left" Margin="30,0,0,50" Spacing="20">
+            
+            <Button x:Name="BotonMostrarRespuesta"
+                    Click="MostrarRespuesta_Click"
+                    PointerEntered="MostrarRespuesta_PointerEntered"
+                    PointerExited="MostrarRespuesta_PointerExited"
+                    BorderThickness="0">
+                <Border x:Name="MostrarRespuestaBorder" Background="Transparent">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                        <Image x:Name="MostrarRespuestaIcon" Width="130" Height="130" Source="ms-appx:///Assets/MostrarRespuesta96.png" Stretch="Uniform" Margin="-30"/>
+                    </StackPanel>
+                </Border>
+
+            </Button>
+            
             <Button x:Name="RespuestaIncorrecta"
                 Click="RespuestaIncorrecta_Click"
                 PointerEntered="RespuestaIncorrecta_PointerEntered"
                 PointerExited="RespuestaIncorrecta_PointerExited"
                 BorderThickness="0">
-                <Border x:Name="RespuestaIncorrectaBorder" Background="Transparent" Margin="-30">
+                <Border x:Name="RespuestaIncorrectaBorder" Background="Transparent" >
                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
-                        <Image x:Name="RespuestaIncorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaIncorrecta96.png" Stretch="Uniform"/>
+                        <Image x:Name="RespuestaIncorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaIncorrecta96.png" Stretch="Uniform" Margin="-30"/>
                     </StackPanel>
                 </Border>
 
@@ -116,9 +135,9 @@
                 PointerEntered="RespuestaCorrecta_PointerEntered"
                 PointerExited="RespuestaCorrecta_PointerExited"
                 BorderThickness="0">
-                <Border x:Name="RespuestaCorrectaBorder" Background="Transparent" Margin="-30">
+                <Border x:Name="RespuestaCorrectaBorder" Background="Transparent" >
                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
-                        <Image x:Name="RespuestaCorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaCorrecta96.png" Stretch="Uniform"/>
+                        <Image x:Name="RespuestaCorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaCorrecta96.png" Stretch="Uniform" Margin="-30"/>
                     </StackPanel>
                 </Border>
 

@@ -29,19 +29,48 @@
                     <TextBlock x:Name="label1" FontSize="28" Text="Jugador Actual:" FontFamily="Super Wonder" CharacterSpacing="20" Margin="3" />
 
                     <TextBlock x:Name="JugadorActual" Text="label2" FontSize="40" Margin="10,0" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
-                    
+
+
                     <TextBlock x:Name="label2" Text="Siguiente:" FontFamily="Super Wonder" FontSize="20" CharacterSpacing="20" Margin="8" />
 
-                    <!-- SiguienteJugador -->
                     <TextBlock x:Name="SiguienteJugador" Text="label3" FontSize="40" Margin="10,0" Foreground="Cyan" FontFamily="KG Teacher Jordan"/>
-                
-                        <!-- CambiarJugador -->
-                    <Button x:Name="CambiarJugador" Content="Cambio de jugador" Click="CambiarJugador_Click" />
 
-                    <!-- ModificarJugadorBoton -->
-                    <Button x:Name="ModificarJugadorBoton" Content="Modificar jugador" Click="ModificarJugador_Click" />
-                </StackPanel>
-                <!--<Canvas x:Name="MainCanvas" Width="Auto" Height="Auto" />-->
+
+                    <!-- SiguienteJugador -->
+                    <Button x:Name="CambiarJugador"
+                                Click="CambiarJugador_Click"     
+                                PointerEntered="CambiarJugador_PointerEntered"
+                                PointerExited="CambiarJugador_PointerExited"
+                                BorderThickness="0"
+                                Margin="0,0,0,10">
+                        <Border x:Name="CambiarJugadorBorder" Background="Transparent" Margin="-30">
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center"  HorizontalAlignment="Center" Spacing="8">
+                                <Image x:Name="CambiarJugadorIcon" Width="35" Height="35" Source="ms-appx:///Assets/cambioJugadorNormal.png" Stretch="Uniform"/>
+                            </StackPanel>
+                        </Border>
+
+                    </Button>
+            </StackPanel>
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Right" Orientation="Horizontal">
+                <!-- ModificarJugadorBoton -->
+
+                <Button x:Name="ModificarJugadorBoton"
+                        Click="ModificarJugador_Click"
+                        
+                        PointerEntered="ModificarJugador_PointerEntered"
+                        PointerExited="ModificarJugador_PointerExited"
+                        BorderThickness="0"
+                        HorizontalAlignment="Right"
+                        Margin="0,0,0,10">
+                    <Border x:Name="ModificarJugadorBorder" Background="Transparent" Margin="-30">
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="8">
+                            <Image x:Name="ModificarJugadorIcon" Width="35" Height="35" Source="ms-appx:///Assets/editarJugadorNormal.png" Stretch="Uniform"/>
+                        </StackPanel>
+                    </Border>
+
+                </Button>
+            </StackPanel>
+            <!--<Canvas x:Name="MainCanvas" Width="Auto" Height="Auto" />-->
                 
         </Grid>
         <Grid x:Name="MainGrid" Grid.Column="0" Grid.Row="1">

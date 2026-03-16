@@ -19,6 +19,7 @@ using Microsoft.Extensions.Configuration;
 using Preguntas.Modelos;
 using System.Text.Json;
 using Preguntas2._0.Models;
+using System.Threading.Tasks;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -45,7 +46,7 @@ namespace Preguntas2._0
         /// Invoked when the application is launched.
         /// </summary>
         /// <param name="args">Details about the launch request and process.</param>
-        protected override void OnLaunched(Microsoft.UI.Xaml.LaunchActivatedEventArgs args)
+        protected override async void OnLaunched(Microsoft.UI.Xaml.LaunchActivatedEventArgs args)
         {
             List<Categorias> categorias = new List<Categorias>();
             List<Participante> participantes = new List<Participante>();
@@ -108,6 +109,7 @@ namespace Preguntas2._0
                     // If reading or deserialization fails, leave categorias empty.
                 }
             }
+
 
             _window = new MainWindow(categorias);
             _window.Activate();

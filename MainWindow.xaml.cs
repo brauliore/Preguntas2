@@ -5,8 +5,10 @@ using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Controls.Primitives;
 using Microsoft.UI.Xaml.Data;
+using Microsoft.UI.Xaml.Hosting;
 using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
+using Microsoft.UI.Xaml.Media.Animation;
 using Microsoft.UI.Xaml.Media.Imaging;
 using Microsoft.UI.Xaml.Navigation;
 using Preguntas.Modelos;
@@ -15,8 +17,10 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Numerics;
 using System.Runtime.InteropServices.WindowsRuntime;
 using System.Text.Json;
+using System.Threading.Tasks;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
 using Windows.UI;
@@ -40,6 +44,7 @@ namespace Preguntas2._0
         private Windows.UI.Color participanteColor6;
         // deferred save file prompt path
         private string? _pendingSaveFilePath;
+        private Popup inicioPopup;
 
         public MainWindow(List<Categorias> categorias)
         {
@@ -58,7 +63,7 @@ namespace Preguntas2._0
                 presenter.Maximize();
             }
 
-       
+
 
 
             InitializeComponent();
@@ -91,6 +96,44 @@ namespace Preguntas2._0
             }
 
 
+
+        }
+        // Evento KeyDown personalizado (SIN tooltip)
+        private void Grid_KeyDown(object sender, Microsoft.UI.Xaml.Input.KeyRoutedEventArgs e)
+        {
+            if (e.Key == Windows.System.VirtualKey.Space)
+            {
+                ManejarInicio();
+                e.Handled = true;
+            }
+        }
+
+        private async void ManejarInicio()
+        {
+            // 1. Esperamos a que todo se cargue (puedes hacer llamadas a API aquí)
+            await Task.Delay(1000);
+
+            // 2. Animación opcional de salida (Fade out)
+            // Si no quieres complicarte, solo cámbialo a Collapsed
+            OcultarConEfecto();
+        }
+
+        private void OcultarConEfecto()
+        {
+            Storyboard fadeOut = new Storyboard();
+            DoubleAnimation anim = new DoubleAnimation()
+            {
+                From = 1.0,
+                To = 0.0,
+                Duration = TimeSpan.FromMilliseconds(500)
+            };
+
+            Storyboard.SetTarget(anim, SplashOverlay);
+            Storyboard.SetTargetProperty(anim, "Opacity");
+
+            fadeOut.Children.Add(anim);
+            fadeOut.Completed += (s, e) => SplashOverlay.Visibility = Visibility.Collapsed;
+            fadeOut.Begin();
         }
 
         private async void OnActivated_ShowSaveDialog(object? sender, WindowActivatedEventArgs e)
@@ -365,5 +408,8 @@ namespace Preguntas2._0
             if (Participante6.Text != "")
                 Participante6Stack.Background = new SolidColorBrush(args.NewColor);
         }
+
     }
+
+
 }

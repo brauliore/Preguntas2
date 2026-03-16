@@ -9,7 +9,7 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d"
     Title="Preguntas2.0">
-    <Grid>
+    <Grid KeyDown="Grid_KeyDown">
         <Grid.Background>
             <ImageBrush ImageSource="ms-appx:///Assets/fondoInicioEsperaJugadores.png" 
                     Stretch="UniformToFill" />
@@ -129,5 +129,14 @@
             </Border>
             
         </Button>
+
+
+        <Grid x:Name="SplashOverlay" Background="Black" Visibility="Visible" Grid.ColumnSpan="2" Grid.RowSpan="2">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <Image Source="ms-appx:///Assets/PantallaInicio.png" Stretch="Fill" />
+                <ProgressRing IsActive="True" Margin="20"/>
+            </StackPanel>
+        </Grid>
     </Grid>
+    
 </Window>

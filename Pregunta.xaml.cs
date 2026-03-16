@@ -8,14 +8,18 @@ using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
 using Microsoft.UI.Xaml.Media.Animation;
 using Microsoft.UI.Xaml.Media.Imaging;
+using Microsoft.UI.Xaml.Shapes;
 using Preguntas.Modelos;
+using Preguntas2._0.Models;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Numerics;
+using System.Runtime.Intrinsics.X86;
 using System.Threading.Tasks;
+using Windows.Foundation;
 using Windows.Media.Core;
 using Windows.Media.Playback;
 using Windows.Storage;
@@ -44,6 +48,19 @@ namespace Preguntas2._0
         public TimeSpan _timeleft;
         private DispatcherTimer timer1;
         private MediaPlayerElement mediaPlayerElement;
+        private List<ConfetiParticula> particulas = new List<ConfetiParticula>();
+        private Random rand = new Random();
+
+        private readonly List<SolidColorBrush> ColoresConfeti = new List<SolidColorBrush>
+        {
+            new SolidColorBrush(Colors.Gold),
+            new SolidColorBrush(Colors.DeepSkyBlue),
+            new SolidColorBrush(Colors.Magenta),
+            new SolidColorBrush(Colors.LimeGreen),
+            new SolidColorBrush(Colors.OrangeRed),
+            new SolidColorBrush(Colors.Cyan)
+        };
+
 
         public Pregunta(Preguntas.Modelos.Participante participanteActual, string preguntaPrincipal, string imagen, Preguntas.Modelos.Opciones posiblesRespuestas, string respuestaCorrecta, int valor, string pista, List<Preguntas.Modelos.Participante> participantes)
         {
@@ -98,15 +115,9 @@ namespace Preguntas2._0
                     mediaPlayer.AutoPlay = false;
                     // Si quieres que inicie automáticamente
                     mediaPlayerElement.SetMediaPlayer(mediaPlayer); 
-                    // Ruta del video
-                    string videoPath = Path.Combine("C:\\Users\\brive\\OneDrive\\Documents\\GitHub\\Preguntas2.0\\Imagenes\\", imagen); 
-                    if (!File.Exists(videoPath)) 
-                    { 
-                        Debug.WriteLine($"Error: El archivo de video no existe en la ruta: {videoPath}"); 
-                        return; 
-                    } 
+                     
                     // Asignar el MediaSource al MediaPlayer (no al MediaPlayerElement)
-                    mediaPlayer.Source = MediaSource.CreateFromUri(new Uri(videoPath)); 
+                    mediaPlayer.Source = MediaSource.CreateFromUri(new Uri($"ms-appx:///Imagenes/{imagen}")); 
                     // Agregar al Grid principal
                     Media.Children.Add(mediaPlayerElement);
 
@@ -137,21 +148,8 @@ namespace Preguntas2._0
                 imagenPregunta.TabIndex = 7;
 
                 // Cargar la imagen desde la ruta relativa
-                string imagePath = Path.Combine("C:\\Users\\brive\\OneDrive\\Documents\\GitHub\\Preguntas2.0\\Imagenes\\", imagen);
-                // Para rutas relativas en Win UI 3, considera usar algo como:
-                // string appPath = Package.Current.InstalledLocation.Path;
-                // string fullImagePath = Path.Combine(appPath, "Imagenes", imagen);
-                // Pero mantengo tu ruta original para simplicidad.
-
-                if (File.Exists(imagePath))
-                {
-                    BitmapImage bitmapImage = new BitmapImage(new Uri(imagePath));
-                    imagenPregunta.Source = bitmapImage;
-                }
-                else
-                {
-                    // Manejo de error: archivo no encontrado
-                }
+                imagenPregunta.Source = new BitmapImage(new Uri($"ms-appx:///Imagenes/{imagen}"));
+                
 
                 // Agregar al Grid principal
                 Media.Children.Add(imagenPregunta);
@@ -175,6 +173,9 @@ namespace Preguntas2._0
             if (valor >= 300)
             {
                 BotonSkipPregunta.Visibility = Visibility.Collapsed;
+                BotonSkipPreguntaShadow.Visibility = Visibility.Collapsed;
+                SkipPreguntaCount.Visibility = Visibility.Collapsed;
+                SkipPreguntaGrid.Visibility = Visibility.Collapsed;
             }
 
             _opciones = posiblesRespuestas;
@@ -297,12 +298,13 @@ namespace Preguntas2._0
             BotonPista.IsEnabled = false;
 
         }
-        private void OpcionA_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion(); }
-        private void OpcionB_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion(); }
-        private void OpcionC_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion(); }
-        private void OpcionD_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion(); }
+        private void OpcionA_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion("A"); }
+        private void OpcionB_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion("B"); }
+        private void OpcionC_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion("C"); }
+        private void OpcionD_Click(object sender, RoutedEventArgs e) { RespuestaCorrectaSeleccion("D"); }
         private async void RespuestaCorrecta_Click(object sender, RoutedEventArgs e)
         {
+            IniciarConfeti();
             _participanteActual.Puntaje += _valorPregunta;
             await MostrarRespuesta();
             Dispose();
@@ -411,9 +413,10 @@ namespace Preguntas2._0
             {
                 Title = "Question",
                 Content = "Quien quiere robar la pregunta?",
-                PrimaryButtonText = "Select",
+                PrimaryButtonText = "Seleccionar",
                 SecondaryButtonText = "Cancel",
                 DefaultButton = ContentDialogButton.Primary,
+                Background = new SolidColorBrush(Colors.DarkBlue) { Opacity = 0.9 },
                 XamlRoot = this.Content.XamlRoot
             };
 
@@ -424,7 +427,9 @@ namespace Preguntas2._0
                 RadioButton radioButton = new RadioButton
                 {
                     Content = participante.Nombre + " (" + participante.Comodines["Robar Pregunta"] + ")",
-                    Tag = participante // Almacena el participante para fácil acceso
+                    Tag = participante, // Almacena el participante para fácil acceso
+                    FontFamily = new FontFamily("Super Wonder"),
+                    FontSize = 40
                 };
                 radioButtons.Items.Add(radioButton);
             }
@@ -447,7 +452,7 @@ namespace Preguntas2._0
             {
                 Children =
                 {
-                    new TextBlock { Text = "Quien quiere robar la pregunta?", Margin = new Thickness(0, 0, 0, 10) },
+                    new TextBlock { Text = "Quien quiere robar la pregunta?", Margin = new Thickness(0, 0, 0, 10), FontFamily = new FontFamily("Super Wonder"), FontSize = 40 },
                     radioButtons
                 }
             };
@@ -476,16 +481,26 @@ namespace Preguntas2._0
         }
         private void Pista_Click(object sender, RoutedEventArgs e) 
         {
-            //if (_pista == "")
-            //{
-            //    PistaRespuesta pistaRespuesta = new PistaRespuesta("", _respuestaCorrecta);
-            //    pistaRespuesta.ShowDialog();
-            //}
-            //else
-            //{
-            //    PistaRespuesta pistaRespuesta = new PistaRespuesta(_pista, "");
-            //    pistaRespuesta.ShowDialog();
-            //}
+            TextBlock contentText = new TextBlock()
+            {
+                Text = _pista == "" ? "No hay pista disponible para esta pregunta." : _pista,
+                FontFamily = new FontFamily("Super Wonder"),
+                FontSize = 60,
+                Foreground = new SolidColorBrush(Colors.White),
+                TextWrapping = TextWrapping.Wrap,
+                TextAlignment = TextAlignment.Center,
+                Margin = new Thickness(20)
+            };
+
+            _ = new ContentDialog
+            {
+                Title = "Pista",
+                Content = contentText, 
+                Background = new SolidColorBrush(Colors.DarkBlue) { Opacity = 0.9 },
+                CloseButtonText = "Cerrar",
+                XamlRoot = this.Content.XamlRoot
+            }.ShowAsync();
+
             BotonPista.IsEnabled = false;
             _participanteActual.Comodines["Pista"] -= 1;
             PistaCount.Value = _participanteActual.Comodines["Pista"];
@@ -507,7 +522,7 @@ namespace Preguntas2._0
             }
         }
 
-        private void RespuestaCorrectaSeleccion()
+        private void RespuestaCorrectaSeleccion(string seleccionada)
         {
             if (OpcionA.Content.ToString() == _respuestaCorrecta)
             {
@@ -515,6 +530,10 @@ namespace Preguntas2._0
                 OpcionB.IsEnabled = false;
                 OpcionC.IsEnabled = false;
                 OpcionD.IsEnabled = false;
+                if (seleccionada == "A")
+                {
+                    IniciarConfeti();
+                }
             }
             else if (OpcionB.Content.ToString() == _respuestaCorrecta)
             {
@@ -522,6 +541,10 @@ namespace Preguntas2._0
                 OpcionB.IsEnabled = true;
                 OpcionC.IsEnabled = false;
                 OpcionD.IsEnabled = false;
+                if (seleccionada == "B")
+                {
+                    IniciarConfeti();
+                }
             }
             else if (OpcionC.Content.ToString() == _respuestaCorrecta)
             {
@@ -529,6 +552,10 @@ namespace Preguntas2._0
                 OpcionB.IsEnabled = false;
                 OpcionC.IsEnabled = true;
                 OpcionD.IsEnabled = false;
+                if (seleccionada == "C")
+                {
+                    IniciarConfeti();
+                }
             }
             else
             {
@@ -536,6 +563,10 @@ namespace Preguntas2._0
                 OpcionB.IsEnabled = false;
                 OpcionC.IsEnabled = false;
                 OpcionD.IsEnabled = true;
+                if (seleccionada == "D")
+                {
+                    IniciarConfeti();
+                }
             }
 
         }
@@ -584,30 +615,59 @@ namespace Preguntas2._0
 
         }
 
+        private void MostrarRespuesta_PointerEntered(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // icono hover (agrega Assets/start-hover.png)
+                MostrarRespuestaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/MostrarRespuestaFilled96.png"));
+            }
+            catch { }
+
+        }
+
+        private void MostrarRespuesta_PointerExited(object sender, PointerRoutedEventArgs e)
+        {
+            try
+            {
+                // volver al icono normal
+                MostrarRespuestaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/MostrarRespuesta96.png"));
+            }
+            catch { }
+
+        }
+
         private Task MostrarDialogoGiro()
         {
             var tarjeta = new MyFlipCardControl();
+            tarjeta.TextoRespuesta.Visibility = Visibility.Collapsed;
+            tarjeta.RespuestaShadow.Visibility = Visibility.Collapsed;
 
-            Popup flipPopup = new Popup();
-            flipPopup.XamlRoot = this.Content.XamlRoot;
-            flipPopup.Child = tarjeta;
+            tarjeta.TextoRespuesta.Text = _respuestaCorrecta;
+            ApplyNeonGlow(tarjeta.RespuestaShadow, Colors.Cyan);
 
-            // Centrado manual (truco para WinUI 3)
-            flipPopup.HorizontalOffset = (tarjeta.ActualWidth / 2) + 500; // Ancho/2
-            flipPopup.VerticalOffset = (tarjeta.ActualHeight / 2) + 200;   // Alto/2
+            Popup flipPopup = new Popup()
+            {
+                XamlRoot = this.Content.XamlRoot,
+                Child = tarjeta,
+                IsOpen = true
+            };
+
+            var bounds = this.Bounds; // tamaño de la ventana
+            flipPopup.HorizontalOffset = (bounds.Width - tarjeta.ActualWidth) / 4;
+            flipPopup.VerticalOffset = (bounds.Height - tarjeta.ActualHeight) / 5;
 
             var tcs = new TaskCompletionSource<bool>();
 
-            flipPopup.IsOpen = true;
 
             // Llamamos al giro después de un breve delay para asegurar que el control esté renderizado
             DispatcherQueue.TryEnqueue(async () =>
             {
                 try
                 {
-                    await Task.Delay(500);
+                    await Task.Delay(1000);
                     tarjeta.IniciarGiro();
-                    await Task.Delay(5000);
+                    await Task.Delay(4000);
                     await tarjeta.DesvanecerYCerrar();
                 }
                 catch
@@ -623,8 +683,51 @@ namespace Preguntas2._0
 
             return tcs.Task;
         }
-        
 
+        private void IniciarConfeti()
+        {
+            for (int i = 0; i < 100; i++)
+            {
+                var colorAleatorio = ColoresConfeti[rand.Next(ColoresConfeti.Count)];
+                //cambia de forma aleatoriamente entre rectángulos y elipses
+                if(colorAleatorio != null) {
+                    Shape forma = null;  
+                    if (rand.Next(2) == 0)
+                    {
+                        forma = new Ellipse { Width = 10, Height = 10, Fill = colorAleatorio, RenderTransformOrigin = new Point(0.5, 0.5) };
+                    }
+                    else
+                    {
+                        forma = new Rectangle { Width = 10, Height = 10, Fill = colorAleatorio, RenderTransformOrigin = new Point(0.5, 0.5) };
+                    }
+
+                    ConfettiCanvas.Children.Add(forma);
+                    particulas.Add(new ConfetiParticula
+                    {
+                        Forma = forma,
+                        X = rand.NextDouble() * this.Content.ActualSize.X,
+                        Y = -10, // Empiezan fuera de la pantalla arriba
+                        VelocidadY = rand.NextDouble() * 5 + 2,
+                        VelocidadX = rand.NextDouble() * 2 - 1
+                    });
+                }
+            }
+
+            DispatcherTimer timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(16) };
+            timer.Tick += (s, e) => {
+                foreach (var p in particulas)
+                {
+                    p.Y += p.VelocidadY;
+                    p.X += p.VelocidadX;
+
+                    Canvas.SetLeft(p.Forma, p.X);
+                    Canvas.SetTop(p.Forma, p.Y);
+                }
+            };
+            timer.Start();
+        }
+
+        
         // Dispose (opcional, para liberar recursos)
         public void Dispose()
         {

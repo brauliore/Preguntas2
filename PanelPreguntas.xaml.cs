@@ -8,6 +8,7 @@ using Microsoft.UI.Xaml.Data;
 using Microsoft.UI.Xaml.Documents;
 using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
+using Microsoft.UI.Xaml.Media.Imaging;
 using Microsoft.UI.Xaml.Navigation;
 using Preguntas.Modelos;
 using System;
@@ -19,8 +20,10 @@ using System.Runtime.InteropServices.WindowsRuntime;
 using System.Threading.Tasks;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.System;
 using Windows.UI;
 using Windows.UI.Text;
+using Windows.Web.Http;
 using WinRT.Interop;
 
 // To learn more about WinUI, the WinUI project structure,
@@ -308,14 +311,23 @@ public sealed partial class PanelPreguntas : Window
         // Crear y mostrar la ventana de pregunta
         Pregunta principalPreguntas = new Pregunta(participanteActual, preguntaEscogida.PreguntaPrincipal, preguntaEscogida.Imagen, preguntaEscogida.PosiblesRespuestas, preguntaEscogida.RespuestaCorrecta, preguntaEscogida.Valor, preguntaEscogida.Pista, _participantes);
 
+        await EnviarMensajeTelegram($"{CategoriaValor[0]}:{preguntaEscogida.Valor} -> {preguntaEscogida.RespuestaCorrecta}");
+
         var tcs = new TaskCompletionSource<bool>();
+
+        //Desactivar temporalmente la ventana principal para evitar que el usuario interactúe con ella mientras la ventana de pregunta está abierta
+        // Para ocultar la ventana:
+        var hWnd = WinRT.Interop.WindowNative.GetWindowHandle(this);
+        var myAppWindow = AppWindow.GetFromWindowId(Microsoft.UI.Win32Interop.GetWindowIdFromWindow(hWnd));
+        myAppWindow.Hide(); // ¡Aquí está el método oculto!
 
         void OnClosed(object s, WindowEventArgs args)
         {
             principalPreguntas.Closed -= OnClosed;
             tcs.TrySetResult(true);
+            this.Activate(); // Reactivar la ventana principal cuando se cierre la ventana de pregunta
         }
-
+        principalPreguntas.Title = $"{CategoriaValor[0]} - {preguntaEscogida.Valor} puntos";
         principalPreguntas.Closed += OnClosed;
         principalPreguntas.Activate();
 
@@ -331,6 +343,18 @@ public sealed partial class PanelPreguntas : Window
         Ordenar_por_puntaje();
         SiguienteParticipante();
     }
+    public async Task EnviarMensajeTelegram(string Respuesta)
+    {
+        string token = "8562606157:AAES-X4Mc6O-g_kg9mQgZq3XV4wjr15bbaU";
+        string chatId = "729277615";
+        string mensaje = Respuesta;
+
+        using var client = new HttpClient();
+        var url = new Uri($"https://api.telegram.org/bot{token}/sendMessage?chat_id={chatId}&text={Uri.EscapeDataString(mensaje)}");
+
+        await client.GetAsync(url);
+    }
+
     private void SiguienteParticipante()
     {
         participanteActualIndex += 1;
@@ -410,5 +434,49 @@ public sealed partial class PanelPreguntas : Window
         {
             _participantes[index] = participanteParaActualizar;
         }
+    }
+
+    private void CambiarJugador_PointerEntered(object sender, PointerRoutedEventArgs e)
+    {
+        try
+        {
+            // icono hover (agrega Assets/start-hover.png)
+            CambiarJugadorIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/cambioJugadorFilled.png"));
+        }
+        catch { }
+
+    }
+
+    private void CambiarJugador_PointerExited(object sender, PointerRoutedEventArgs e)
+    {
+        try
+        {
+            // volver al icono normal
+            CambiarJugadorIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/cambioJugadorNormal.png"));
+        }
+        catch { }
+
+    }
+
+    private void ModificarJugador_PointerEntered(object sender, PointerRoutedEventArgs e)
+    {
+        try
+        {
+            // icono hover (agrega Assets/start-hover.png)
+            ModificarJugadorIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/editarJugadorFilled.png"));
+        }
+        catch { }
+
+    }
+
+    private void ModificarJugador_PointerExited(object sender, PointerRoutedEventArgs e)
+    {
+        try
+        {
+            // volver al icono normal
+            ModificarJugadorIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/editarJugadorNormal.png"));
+        }
+        catch { }
+
     }
 }
