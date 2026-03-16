@@ -106,7 +106,7 @@
                          Tag="6"
                          TextChanged="Participate_TextChanged"/>
                 <StackPanel Orientation="Horizontal" Margin="10,0">
-                    <Ellipse x:Name="Participante6Swatch" Width="20" Height="20" Fill="DarkSeaGreen" VerticalAlignment="Center" />
+                    <Ellipse x:Name="Participante6Swatch" Width="20" Height="20" Fill="DarkOliveGreen" VerticalAlignment="Center" />
                     <Button x:Name="Participante6ColorBtn" Margin="6,0,0,0" Click="OpenColorPicker_Click" Tag="6" Content="..." />
                 </StackPanel>
             </StackPanel>
