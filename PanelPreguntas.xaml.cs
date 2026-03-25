@@ -17,14 +17,17 @@ using System.Collections.ObjectModel;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
+using System.Text.Json;
 using System.Threading.Tasks;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.Storage;
 using Windows.System;
 using Windows.UI;
 using Windows.UI.Text;
 using Windows.Web.Http;
 using WinRT.Interop;
+
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -242,21 +245,39 @@ public sealed partial class PanelPreguntas : Window
             indexParticipante++;
         }
 
-        SaveGame();
+        SaveGameAsync();
     }
 
-    private void SaveGame()
+    private async Task SaveGameAsync()
     {
-        //Este metodo se encarga de guardar el estado actual del juego en un archivo JSON para poder cargarlo posteriormente
-        string json = System.Text.Json.JsonSerializer.Serialize(new
+        try
         {
-            Categorias = _categorias,
-            Participantes = _participantes
-        }, new System.Text.Json.JsonSerializerOptions { WriteIndented = true });
+            // ✅ PASO 1: Obtener LocalFolder
+            StorageFolder localFolder = ApplicationData.Current.LocalFolder;
 
-        //Save the file in the project folder
-        string filePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "savegame.json");
-        File.WriteAllText(filePath, json);
+            // ✅ PASO 2: Crear archivo (SIEMPRE ASYNC)
+            StorageFile saveFile = await localFolder.CreateFileAsync(
+                "savegame.json",
+                CreationCollisionOption.ReplaceExisting);
+
+            // ✅ PASO 3: Crear JSON
+            string json = JsonSerializer.Serialize(new
+            {
+                Categorias = _categorias ?? new List<Categorias>(),
+                Participantes = _participantes ?? new List<Participante>(),
+                Fecha = DateTime.Now
+            }, new JsonSerializerOptions { WriteIndented = true });
+
+            // ✅ PASO 4: ESCRIBIR (SIEMPRE ASYNC)
+            await FileIO.WriteTextAsync(saveFile, json);
+
+            System.Diagnostics.Debug.WriteLine("✅ ¡Savegame GUARDADO!");
+        }
+        catch (Exception ex)
+        {
+            System.Diagnostics.Debug.WriteLine($"❌ Error: {ex.Message}");
+        }
+
     }
 
     private string ConvertToHex(Color color)

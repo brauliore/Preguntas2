@@ -23,6 +23,7 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
+using Windows.Storage;
 using Windows.UI;
 using Windows.UI.ViewManagement;
 using WinRT.Interop;
@@ -42,8 +43,6 @@ namespace Preguntas2._0
         private Windows.UI.Color participanteColor4;
         private Windows.UI.Color participanteColor5;
         private Windows.UI.Color participanteColor6;
-        // deferred save file prompt path
-        private string? _pendingSaveFilePath;
         private Popup inicioPopup;
 
         public MainWindow(List<Categorias> categorias)
@@ -86,17 +85,29 @@ namespace Preguntas2._0
             Participante6Swatch.Fill = new SolidColorBrush(participanteColor6);
 
 
-            // If a savegame exists we defer asking the user until the Window is activated
-            string saveFilePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "savegame.json");
-            if (File.Exists(saveFilePath))
+            CargarJuegoAsync();
+
+
+
+        }
+
+
+        private async Task CargarJuegoAsync()
+        {
+            try
             {
-                _pendingSaveFilePath = saveFilePath;
-                // Show dialog after the window has a XamlRoot (on first activation)
-                this.Activated += OnActivated_ShowSaveDialog;
+                StorageFolder localFolder = Windows.Storage.ApplicationData.Current.LocalFolder;
+                StorageFile saveFile = await localFolder.GetFileAsync("savegame.json");
+                if (saveFile != null)
+                {
+                    ShowSaveDialog();
+                }
+                    
             }
-
-
-
+            catch (FileNotFoundException)
+            {
+                // No existe savegame
+            }
         }
         // Evento KeyDown personalizado (SIN tooltip)
         private void Grid_KeyDown(object sender, Microsoft.UI.Xaml.Input.KeyRoutedEventArgs e)
@@ -136,13 +147,8 @@ namespace Preguntas2._0
             fadeOut.Begin();
         }
 
-        private async void OnActivated_ShowSaveDialog(object? sender, WindowActivatedEventArgs e)
+        private async void ShowSaveDialog()
         {
-            // Unsubscribe so it only runs once
-            this.Activated -= OnActivated_ShowSaveDialog;
-
-            if (string.IsNullOrEmpty(_pendingSaveFilePath)) return;
-
             try
             {
                 var contentDialog = new ContentDialog
@@ -159,7 +165,9 @@ namespace Preguntas2._0
                 {
                     try
                     {
-                        string saveJson = File.ReadAllText(_pendingSaveFilePath);
+                        StorageFolder localFolder = Windows.Storage.ApplicationData.Current.LocalFolder;
+                        StorageFile saveFile = await localFolder.GetFileAsync("savegame.json");
+                        string saveJson = await FileIO.ReadTextAsync(saveFile, Windows.Storage.Streams.UnicodeEncoding.Utf8);
                         var saved = JsonSerializer.Deserialize<SavedGame>(saveJson);
                         if (saved != null)
                         {
@@ -172,10 +180,6 @@ namespace Preguntas2._0
                 }
             }
             catch { }
-            finally
-            {
-                _pendingSaveFilePath = null;
-            }
         }
 
         private async void IniciarJuego_Click(object sender, RoutedEventArgs e)

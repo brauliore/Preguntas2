@@ -1,4 +1,5 @@
-﻿using Microsoft.UI.Xaml;
+﻿using Microsoft.Extensions.Configuration;
+using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Controls.Primitives;
 using Microsoft.UI.Xaml.Data;
@@ -6,20 +7,20 @@ using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
 using Microsoft.UI.Xaml.Navigation;
 using Microsoft.UI.Xaml.Shapes;
+using Preguntas.Modelos;
+using Preguntas2._0.Models;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
+using System.Text.Json;
+using System.Threading.Tasks;
 using Windows.ApplicationModel;
 using Windows.ApplicationModel.Activation;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
-using Microsoft.Extensions.Configuration;
-using Preguntas.Modelos;
-using System.Text.Json;
-using Preguntas2._0.Models;
-using System.Threading.Tasks;
+using Windows.Storage;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -51,63 +52,21 @@ namespace Preguntas2._0
             List<Categorias> categorias = new List<Categorias>();
             List<Participante> participantes = new List<Participante>();
 
-            // Pregunta primero por savegame.json, si existe, para cargar el estado guardado. Si no, intenta cargar preguntas.json para la configuración inicial.
-            // Intentar localizar 'preguntas.json' en varias ubicaciones comunes
-            string? jsonPath = null;
             try
             {
-                
-                // 1) Output / runtime directory
-                string baseDir = AppContext.BaseDirectory ?? string.Empty;
-                string candidate = System.IO.Path.Combine(baseDir, "preguntas.json");
-                if (File.Exists(candidate))
-                {
-                    jsonPath = candidate;
-                }
+                // ✅ Leer archivo embebido correctamente
+                StorageFile file = await StorageFile.GetFileFromApplicationUriAsync(new Uri("ms-appx:///Assets/preguntas.json"));
+                string json = await FileIO.ReadTextAsync(file, Windows.Storage.Streams.UnicodeEncoding.Utf8);
 
-                // 2) Current working directory
-                if (jsonPath == null)
+                if (!string.IsNullOrWhiteSpace(json))
                 {
-                    candidate = System.IO.Path.Combine(Environment.CurrentDirectory, "preguntas.json");
-                    if (File.Exists(candidate)) jsonPath = candidate;
+                    categorias = JsonSerializer.Deserialize<List<Categorias>>(json) ?? new List<Categorias>();
                 }
-
-                // 3) If packaged, InstalledLocation
-                if (jsonPath == null)
-                {
-                    try
-                    {
-                        var installed = Windows.ApplicationModel.Package.Current.InstalledLocation.Path;
-                        candidate = System.IO.Path.Combine(installed, "preguntas.json");
-                        if (File.Exists(candidate)) jsonPath = candidate;
-                    }
-                    catch
-                    {
-                        // ignore - Package may not be available for unpackaged apps
-                    }
-                }
-                
-                
             }
-            catch
+            catch (Exception ex)
             {
-                // ignore probing failures
-            }
-
-            if (jsonPath != null)
-            {
-                try
-                {
-                    string json = File.ReadAllText(jsonPath);
-                    if (!string.IsNullOrWhiteSpace(json))
-                    {
-                        categorias = JsonSerializer.Deserialize<List<Categorias>>(json) ?? new List<Categorias>();
-                    }
-                }
-                catch
-                {
-                    // If reading or deserialization fails, leave categorias empty.
-                }
+                System.Diagnostics.Debug.WriteLine($"Error cargando JSON: {ex.Message}");
+                categorias = new List<Categorias>();
             }
 
 

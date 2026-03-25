@@ -16,7 +16,7 @@
   <mp:PhoneIdentity PhoneProductId="966b5d35-9f2e-45d9-a19f-dc673ea9a733" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>Preguntas2.0</DisplayName>
+    <DisplayName>Pregunta2</DisplayName>
     <PublisherDisplayName>babo</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -36,7 +36,7 @@
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
         DisplayName="Preguntas2.0"
-        Description="Preguntas2.0"
+        Description="Preguntas2"
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">

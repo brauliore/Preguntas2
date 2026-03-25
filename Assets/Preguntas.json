@@ -1,0 +1,1242 @@
+[
+	{
+		"Nombre": "Biología",
+		"Frase": "",
+		"Color": "Green",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cómo se llaman los animales que comen tanto plantas como carne?",
+				"Imagen": "oso_alimentacion.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Herbívoros",
+					"OpcionB": "Carnívoros",
+					"OpcionC": "Omnívoros",
+					"OpcionD": "Frugívoros"
+				},
+				"Pista": "Los osos y los cerdos son ejemplos de esto.",
+				"RespuestaCorrecta": "Omnívoros",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Qué animal marino es considerado el más inteligente debido a su capacidad de comunicación?",
+				"Imagen": "oceano.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Tiburón",
+					"OpcionB": "Delfín",
+					"OpcionC": "Atún",
+					"OpcionD": "Medusa"
+				},
+				"Pista": "Es un mamífero cetáceo que vive en grupos llamados manadas.",
+				"RespuestaCorrecta": "Delfín",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el proceso de sueño profundo en el que entran algunos animales durante el invierno?",
+				"Imagen": "oso_durmiendo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Migración",
+					"OpcionB": "Hibernación",
+					"OpcionC": "Camuflaje",
+					"OpcionD": "Mutación"
+				},
+				"Pista": "Sirve para ahorrar energía cuando hay poco alimento.",
+				"RespuestaCorrecta": "Hibernación",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué clase de moluscos se caracteriza por tener pies modificados en tentáculos unidos a la cabeza?",
+				"Imagen": "cefalopodo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Gasterópodos",
+					"OpcionB": "Bivalvos",
+					"OpcionC": "Cefalópodos",
+					"OpcionD": "Poliplacóforos"
+				},
+				"Pista": "Ejemplos: el pulpo y el calamar.",
+				"RespuestaCorrecta": "Cefalópodos",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el pigmento responsable de captar la luz en la fase luminosa de la fotosíntesis?",
+				"Imagen": "clorofila.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Caroteno",
+					"OpcionB": "Xantofila",
+					"OpcionC": "Clorofila",
+					"OpcionD": "Antocianina"
+				},
+				"Pista": "Da el color verde característico a las plantas.",
+				"RespuestaCorrecta": "Clorofila",
+				"Valor": 300
+			},	
+			{
+				"PreguntaPrincipal": "¿Qué organelo celular posee su propio ADN circular, similar al de las bacterias?",
+				"Imagen": "mitocondria_adn.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Lisosoma",
+					"OpcionB": "Mitocondria",
+					"OpcionC": "Aparato de Golgi",
+					"OpcionD": "Vacuola"
+				},
+				"Pista": "Apoya la teoría endosimbiótica.",
+				"RespuestaCorrecta": "Mitocondria",
+				"Valor": 350
+			},	
+			{
+				"PreguntaPrincipal": "¿Qué científico es considerado el padre de la genética por sus experimentos con guisantes?",
+				"Imagen": "mendel.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Charles Darwin",
+					"OpcionB": "Gregor Mendel",
+					"OpcionC": "Thomas Morgan",
+					"OpcionD": "Francis Crick"
+				},
+				"Pista": "Era un monje agustino.",
+				"RespuestaCorrecta": "Gregor Mendel",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué nombre recibe el fenómeno donde un organismo imita el aspecto de otro para obtener ventaja?",
+				"Imagen": "mimetismo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Cripsis",
+					"OpcionB": "Aposematismo",
+					"OpcionC": "Mimetismo",
+					"OpcionD": "Mutualismo"
+				},
+				"Pista": "La mariposa virrey lo hace para parecerse a la monarca.",
+				"RespuestaCorrecta": "Mimetismo",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el proceso mediante el cual una célula programa su propia muerte?",
+				"Imagen": "apoptosis.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Necrosis",
+					"OpcionB": "Apoptosis",
+					"OpcionC": "Mitosis",
+					"OpcionD": "Fagocitosis"
+				},
+				"Pista": "Se conoce como muerte celular programada.",
+				"RespuestaCorrecta": "Apoptosis",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué orgánulo es el encargado de la síntesis de lípidos y la detoxificación celular?",
+				"Imagen": "reticulo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ribosoma",
+					"OpcionB": "Lisosoma",
+					"OpcionC": "Retículo Endoplasmático Liso",
+					"OpcionD": "Aparato de Golgi"
+				},
+				"Pista": "A diferencia del rugoso, no tiene ribosomas adheridos.",
+				"RespuestaCorrecta": "Retículo Endoplasmático Liso",
+				"Valor": 550
+			}
+			
+		]
+	},
+	{
+		"Nombre": "Química",
+		"Frase": "",
+		"Color": "Orange",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es elemento más abundante del universo?",
+				"Imagen": "universo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Carbono",
+					"OpcionB": "Oxígeno",
+					"OpcionC": "Helio",
+					"OpcionD": "Hidrógeno"
+				},
+				"Pista": "Empieza con H",
+				"RespuestaCorrecta": "Hidrógeno",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Que elemento químico es represenado por el simbolo AU?",
+				"Imagen": "au.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Oro",
+					"OpcionB": "Arsénico",
+					"OpcionC": "Astato",
+					"OpcionD": "Aluminio"
+				},
+				"Pista": "Empieza con O",
+				"RespuestaCorrecta": "Oro",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el símbolo químico del Rodio?",
+				"Imagen": "rodio.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ru",
+					"OpcionB": "Ro",
+					"OpcionC": "Rh",
+					"OpcionD": "Rd"
+				},
+				"Pista": "Empieza con R",
+				"RespuestaCorrecta": "Rh",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el proceso físico-químico donde una sustancia pasa de estado sólido a líquido al aumentar su temperatura, superando la energía de sus enlaces intermoleculares?",
+				"Imagen": "cambio_estado.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sublimación",
+					"OpcionB": "Deposición",
+					"OpcionC": "Fusión",
+					"OpcionD": "Vaporización"
+				},
+				"Pista": "Ocurre con el hielo seco (CO2 sólido).",
+				"RespuestaCorrecta": "Sublimación",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué compuesto es el principal responsable del carácter ácido de la lluvia ácida?",
+				"Imagen": "lluvia_acida.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Metano",
+					"OpcionB": "Ácido Sulfúrico (H2SO4)",
+					"OpcionC": "Amoníaco",
+					"OpcionD": "Ozono"
+				},
+				"Pista": "Se forma a partir de óxidos de azufre (SOx) emitidos por industrias.",
+				"RespuestaCorrecta": "Ácido Sulfúrico (H2SO4)",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué nombre recibe el proceso de separación de una mezcla basado en la diferencia de puntos de ebullición?",
+				"Imagen": "destilacion.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Filtración",
+					"OpcionB": "Cromatografía",
+					"OpcionC": "Destilación",
+					"OpcionD": "Decantación"
+				},
+				"Pista": "Se usa comúnmente en la industria del petróleo.",
+				"RespuestaCorrecta": "Destilación",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Qué tipo de reacción ocurre cuando un ácido graso reacciona con una base fuerte para formar jabón?",
+				"Imagen": "saponificacion.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Esterificación",
+					"OpcionB": "Saponificación",
+					"OpcionC": "Hidrogenación",
+					"OpcionD": "Polimerización"
+				},
+				"Pista": "Es una hidrólisis básica de un éster.",
+				"RespuestaCorrecta": "Saponificación",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué ley establece que la velocidad de una reacción química es proporcional al producto de las concentraciones de los reactivos?",
+				"Imagen": "cinetica_quimica.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ley de Hess",
+					"OpcionB": "Ley de Acción de Masas",
+					"OpcionC": "Ley de Raoult",
+					"OpcionD": "Ley de Henry"
+				},
+				"Pista": "Fue propuesta por Guldberg y Waage.",
+				"RespuestaCorrecta": "Ley de Acción de Masas",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué elemento es el más electronegativo de la tabla periódica?",
+				"Imagen": "electronegatividad.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Oxígeno",
+					"OpcionB": "Cloro",
+					"OpcionC": "Flúor",
+					"OpcionD": "Helio"
+				},
+				"Pista": "Se encuentra en el grupo 17, periodo 2.",
+				"RespuestaCorrecta": "Flúor",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué tipo de decaimiento radiactivo emite un núcleo de Helio (2 protones y 2 neutrones)?",
+				"Imagen": "radioactividad.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Radiación Beta",
+					"OpcionB": "Radiación Gamma",
+					"OpcionC": "Radiación Alfa",
+					"OpcionD": "Emisión de positrones"
+				},
+				"Pista": "Reduce el número atómico en 2 y el número másico en 4.",
+				"RespuestaCorrecta": "Radiación Alfa",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Logos",
+		"Frase": "",
+		"Color": "Turquoise",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "at-t.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "AT&T",
+					"OpcionB": "World Wide",
+					"OpcionC": "Naciones Unidas",
+					"OpcionD": "Global"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "AT&T",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "Crayola-Logo.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Pencil",
+					"OpcionB": "BIC",
+					"OpcionC": "Crayola",
+					"OpcionD": "Play-Doh"
+				},
+				"Pista": "Empieza con C",
+				"RespuestaCorrecta": "Crayola",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "Electrolit-logo.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Fruit",
+					"OpcionB": "CBS",
+					"OpcionC": "Electrolit",
+					"OpcionD": "NBC"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Electrolit",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "cadillac_logo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Alfa Romeo",
+					"OpcionB": "Chrysler",
+					"OpcionC": "Cadillac",
+					"OpcionD": "Dodge"
+				},
+				"Pista": "Empieza con C",
+				"RespuestaCorrecta": "Cadillac",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "atari.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Acura",
+					"OpcionB": "Atari",
+					"OpcionC": "Arcfox",
+					"OpcionD": "Aixam"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Atari",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "columbia.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "AT&T",
+					"OpcionB": "World Wide",
+					"OpcionC": "Naciones Unidas",
+					"OpcionD": "Global"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "AT&T",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "New-York-Times.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Times New Roman",
+					"OpcionB": "New York Times",
+					"OpcionC": "New yorker",
+					"OpcionD": "Newsday"
+				},
+				"Pista": "Empieza con N",
+				"RespuestaCorrecta": "New York Times",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "johndeere.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "John Deere",
+					"OpcionB": "Wildlife Conservation Society",
+					"OpcionC": "Wild Life Protection",
+					"OpcionD": "Reindeer Company"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "John Deere",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "american-motors.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "American Motors",
+					"OpcionB": "Marlboro",
+					"OpcionC": "Audi Sports",
+					"OpcionD": "AM General"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "American Motors",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿De que compañia es este logo?",
+				"Imagen": "zillow.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Zadig&Voltaire",
+					"OpcionB": "Zero Motorcycles",
+					"OpcionC": "Zurich",
+					"OpcionD": "Zillow"
+				},
+				"Pista": "es una empresa estadounidense del mercado inmobiliario tecnológico que fue fundada en 2006",
+				"RespuestaCorrecta": "Zillow",
+				"Valor": 550
+			}
+			
+		]
+	},
+	{
+		"Nombre": "Geografía",
+		"Frase": "¡Vengadores, unidos!",
+		"Color": "Blue",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es el oceano más grande del planeta tierra?",
+				"Imagen": "oceano.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Oceano Pacífico",
+					"OpcionB": "Oceano Atlántico",
+					"OpcionC": "Oceano Índico",
+					"OpcionD": "Oceano Antártico"
+				},
+				"Pista": "Empieza con P",
+				"RespuestaCorrecta": "Oceano Pacífico",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿De qué país es esta bandera?",
+				"Imagen": "iran.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Iran",
+					"OpcionB": "Vietnam",
+					"OpcionC": "Iraq",
+					"OpcionD": "Siria"
+				},
+				"Pista": "Empieza con I",
+				"RespuestaCorrecta": "Iran",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre de la capital de Belice?",
+				"Imagen": "Belice.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Belmopán",
+					"OpcionB": "Cuidad de Belice",
+					"OpcionC": "San Ignacio",
+					"OpcionD": "San Pedro"
+				},
+				"Pista": "Empieza con B",
+				"RespuestaCorrecta": "Belmopán",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es la principal cordillera que divide Europa de Asia?",
+				"Imagen": "Montes-Urales.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Urales",
+					"OpcionB": "Alpes",
+					"OpcionC": "Andes",
+					"OpcionD": "Cárpatos"
+				},
+				"Pista": "Empieza con U",
+				"RespuestaCorrecta": "Urales",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué río atraviesa el mayor número de países en el mundo (10 países)?",
+				"Imagen": "danubio.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Nilo",
+					"OpcionB": "Amazonas",
+					"OpcionC": "Danubio",
+					"OpcionD": "Mekong"
+				},
+				"Pista": "Es el segundo río más largo de Europa.",
+				"RespuestaCorrecta": "Danubio",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué país europeo es conocido como el 'País de los mil lagos' (aunque tiene más de 180,000)?",
+				"Imagen": "lagos_norte.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Noruega",
+					"OpcionB": "Finlandia",
+					"OpcionC": "Suecia",
+					"OpcionD": "Suiza"
+				},
+				"Pista": "Su capital es Helsinki.",
+				"RespuestaCorrecta": "Finlandia",
+				"Valor": 350
+			},	
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre de la capital de Nueva Zelanda?",
+				"Imagen": "nuevazelanda.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Auckland",
+					"OpcionB": "Queenstown",
+					"OpcionC": "Christchurch",
+					"OpcionD": "Wellington"
+				},
+				"Pista": "Empieza con W",
+				"RespuestaCorrecta": "Wellington",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿De qué país es esta bandera?",
+				"Imagen": "mali.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Mali",
+					"OpcionB": "Guinea",
+					"OpcionC": "Chad",
+					"OpcionD": "Ghana"
+				},
+				"Pista": "Empieza con I",
+				"RespuestaCorrecta": "Iran",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre de la capital de Kazajistán?",
+				"Imagen": "nuevazelanda.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Almaty",
+					"OpcionB": "Shymkent",
+					"OpcionC": "Astaná",
+					"OpcionD": "Aktobe"
+				},
+				"Pista": "Empieza con A",
+				"RespuestaCorrecta": "Astaná",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué país africano fue el primero en independizarse (anteriormente conocido como Abisinia)?",
+				"Imagen": "etiopia.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Egipto",
+					"OpcionB": "Sudáfrica",
+					"OpcionC": "Etiopía",
+					"OpcionD": "Ghana"
+				},
+				"Pista": "Nunca fue formalmente colonizado, excepto por una breve ocupación italiana. Empieza con E",
+				"RespuestaCorrecta": "Etiopía",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Peliculas",
+		"Frase": "¡En el día más brillante, en la noche más oscura!",
+		"Color": "Purple",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es nombre en clave del agente interpretado por Will Smith en Hombre de Negro?",
+				"Imagen": "will-smith-MIB.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Agente J",
+					"OpcionB": "Agente K",
+					"OpcionC": "Agente L",
+					"OpcionD": "Agente E"
+				},
+				"Pista": "Su nombre oficial en la pelicula es James Edwards",
+				"RespuestaCorrecta": "Agente J",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el nombre de este personaje de Toy Story?",
+				"Imagen": "zurg-villano-de-toy-story.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Zurg",
+					"OpcionB": "Buzz",
+					"OpcionC": "Woody",
+					"OpcionD": "Slinky"
+				},
+				"Pista": "Empieza con Z",
+				"RespuestaCorrecta": "Zurg",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es número del bote en el que escapó Truman?",
+				"Imagen": "truman.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "139",
+					"OpcionB": "138",
+					"OpcionC": "136",
+					"OpcionD": "135"
+				},
+				"Pista": "El número está en la vela",
+				"RespuestaCorrecta": "139",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Cuantos hombres fueron asesinados en esta escena de John Wick?",
+				"Imagen": "johnwick.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "12",
+					"OpcionB": "13",
+					"OpcionC": "14",
+					"OpcionD": "15"
+				},
+				"Pista": "Son más de 11 hombres asesinados",
+				"RespuestaCorrecta": "13",
+				"Valor": 250
+			},		
+			{
+				"PreguntaPrincipal": "¿Cuantas personas tenían lentes(de sol o para ver mejor) en esta escena de Jurassic Park?",
+				"Imagen": "JurasicPark300.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "4",
+					"OpcionB": "5",
+					"OpcionC": "3",
+					"OpcionD": "2"
+				},
+				"Pista": "Cuanta al chofer del vehiculo que si tenía lentes de sol",
+				"RespuestaCorrecta": "3",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Que sucede cuando Neo finalmente caé al final de esta escena?",
+				"Imagen": "neo-cayendo-matrix-1.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Muere",
+					"OpcionB": "Despierta de la matrix al mundo real de un susto",
+					"OpcionC": "Se reinicia el salto",
+					"OpcionD": "Rebota en la calle y vuelve a caer"
+				},
+				"Pista": "Neo no muere porque es el protagonista, pero no sale ileso",
+				"RespuestaCorrecta": "Rebota en la calle y vuelve a caer",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Con qué pregunta Emmett revela la verdad del señor Salvatore?",
+				"Imagen": "legalmenteRubia.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "Fue con su novio a ese restaurante?",
+					"OpcionB": "El nombre de su amigo es?",
+					"OpcionC": "Cuanto tiempo lleva con su novio?",
+					"OpcionD": "Cuál es el nombre de su novio?"
+				},
+				"Pista": "Le pregunta por su novio",
+				"RespuestaCorrecta": "Cuál es el nombre de su novio?",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Nombre y cantante de la canción que está cantando Latrell Spencer?",
+				"Imagen": "Yendondeestanlasrubias.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "I Need You - Vanessa Hudgens",
+					"OpcionB": "Fall Into The Sky - Vanessa Carlton",
+					"OpcionC": "Just See You Tonight - Vanessa Hudgens",
+					"OpcionD": "A Thounsand Miles - Vanessa Carlton"
+				},
+				"Pista": "Empieza con ",
+				"RespuestaCorrecta": "A Thounsand Miles - Vanessa Carlton",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el número de camisa que lleva el compañero que le pasa la bola a Forrest después de la patada inicial?",
+				"Imagen": "ForrestGump_FutbolAmericano.mp4",
+				"PosiblesRespuestas": {
+					"OpcionA": "44",
+					"OpcionB": "11",
+					"OpcionC": "31",
+					"OpcionD": "14"
+				},
+				"Pista": "No es el 44, ese era el de Forrest",
+				"RespuestaCorrecta": "11",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el primer Robin que luego se convierte en Nightwing?",
+				"Imagen": "dickgrayson.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Jason Todd",
+					"OpcionB": "Tim Drake",
+					"OpcionC": "Dick Grayson",
+					"OpcionD": "Damian Wayne"
+				},
+				"Pista": "Empieza con D",
+				"RespuestaCorrecta": "Dick Grayson",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Deportes",
+		"Frase": "",
+		"Color": "Pink",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuanto metros mide una piscina olímpica oficial?",
+				"Imagen": "piscinaolimpica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "50 m",
+					"OpcionB": "60 m",
+					"OpcionC": "80 m",
+					"OpcionD": "100 m"
+				},
+				"Pista": "Empieza con 5",
+				"RespuestaCorrecta": "50 m",
+				"Valor": 100
+			},			
+			{
+				"PreguntaPrincipal": "¿Qué atleta ostenta el récord de más medallas de oro olímpicas en la historia?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Usain Bolt",
+					"OpcionB": "Michael Phelps",
+					"OpcionC": "Carl Lewis",
+					"OpcionD": "Larisa Latynina"
+				},
+				"Pista": "Es un nadador estadounidense apodado 'El Tiburón de Baltimore'.",
+				"RespuestaCorrecta": "Michael Phelps",
+				"Valor": 150
+			},	
+			{
+				"PreguntaPrincipal": "¿Qué país ha ganado más medallas en la historia de los Juegos Olímpicos de Verano?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "China",
+					"OpcionB": "Rusia",
+					"OpcionC": "Estados Unidos",
+					"OpcionD": "Alemania"
+				},
+				"Pista": "Lideran el medallero histórico con más de 2,600 preseas.",
+				"RespuestaCorrecta": "Estados Unidos",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué país encabeza siempre el desfile de las naciones en la ceremonia de apertura?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "El país anfitrión",
+					"OpcionB": "Estados Unidos",
+					"OpcionC": "Grecia",
+					"OpcionD": "Francia"
+				},
+				"Pista": "Se hace en honor a los fundadores de los juegos antiguos.",
+				"RespuestaCorrecta": "Grecia",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el disco de goma que se utiliza en el hockey sobre hielo?",
+				"Imagen": "puck.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Strike",
+					"OpcionB": "Birdie",
+					"OpcionC": "Shuttlecock",
+					"OpcionD": "Puck"
+				},
+				"Pista": "Empieza con P",
+				"RespuestaCorrecta": "Puck",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Que ciudad ha albergado los JJ.OO de Vernao en tres ocaiones diferentes?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Atenas",
+					"OpcionB": "Londres",
+					"OpcionC": "Tokio",
+					"OpcionD": "Los Ángeles"
+				},
+				"Pista": "Empieza con C",
+				"RespuestaCorrecta": "Londres",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es el único deporte olímpico donde hombres y mujeres compiten entre sí en las mismas condiciones?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Vela",
+					"OpcionB": "Tiro con Arco",
+					"OpcionC": "Tenis de mesa",
+					"OpcionD": "Equitación"
+				},
+				"Pista": "Empieza con E",
+				"RespuestaCorrecta": "Equitación",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿En qué deporte olímpico se utiliza el término 'Ippon'?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Esgrima",
+					"OpcionB": "Taekwondo",
+					"OpcionC": "Judo",
+					"OpcionD": "Lucha grecorromana"
+				},
+				"Pista": "Empieza con J",
+				"RespuestaCorrecta": "Judo",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué ciudad es la primera en albergar tanto Juegos Olímpicos de Verano como de Invierno?",
+				"Imagen": "escudoOlimpiadas.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Tokio",
+					"OpcionB": "París",
+					"OpcionC": "Pekín (Beijing)",
+					"OpcionD": "Sapporo"
+				},
+				"Pista": "Albergó el verano en 2008 y el invierno en 2022.",
+				"RespuestaCorrecta": "Pekín (Beijing)",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Que gimnasta sorprendió al mundo al obtener el primer '10 perfecto' en la historia de los JJ.OO?",
+				"Imagen": "gymnastique.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Simone Biles",
+					"OpcionB": "Nadia Comăneci",
+					"OpcionC": "Nelly Kim",
+					"OpcionD": "Olga Korbut"
+				},
+				"Pista": "Conquistó nueve medallas olímpicas; cinco de oro. Está hazaña la realizó en JJ.OO de Montreal 1976. Su nombre empieza con N",
+				"RespuestaCorrecta": "Nadia Comăneci",
+				"Valor": 550
+			}
+		]
+	},
+	{
+		"Nombre": "Música",
+		"Frase": "",
+		"Color": "Red",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Nombre de la canción ganadora de los Oscars a mejor canción original en el 2026?",
+				"Imagen": "oscars.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Golden – KPop Demon Hunters",
+					"OpcionB": "Dear Me – Diane Warren: Relentless",
+					"OpcionC": "I Lied to You – Sinners",
+					"OpcionD": "Sweet Dreams of Joy – Viva Verdi!"
+				},
+				"Pista": "Empieza con G",
+				"RespuestaCorrecta": "Golden – KPop Demon Hunters",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Quién es conocida como la 'Princesa del Pop' tras el éxito de '...Baby One More Time' en 1998?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Christina Aguilera",
+					"OpcionB": "Britney Spears",
+					"OpcionC": "Madonna",
+					"OpcionD": "Jessica Simpson"
+				},
+				"Pista": "Aparece vestida de colegiala en su video debut.",
+				"RespuestaCorrecta": "Britney Spears",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Qué canción de Daddy Yankee de 2004 globalizó el reggaetón?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Lo que pasó, pasó",
+					"OpcionB": "Gasolina",
+					"OpcionC": "Rompe",
+					"OpcionD": "Dile"
+				},
+				"Pista": "Pertenece al álbum 'Barrio Fino'.",
+				"RespuestaCorrecta": "Gasolina",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Qué canción de 1996 de Los del Río se convirtió en un fenómeno mundial de baile?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "La Macarena",
+					"OpcionB": "La Bamba",
+					"OpcionC": "Bailamos",
+					"OpcionD": "Suavemente"
+				},
+				"Pista": "Tiene una coreografía que todos aprendieron en fiestas.",
+				"RespuestaCorrecta": "La Macarena",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Quién cantaba 'Livin' la Vida Loca' en 1999, iniciando el 'Latin Explosion' en EE.UU.?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Enrique Iglesias",
+					"OpcionB": "Marc Anthony",
+					"OpcionC": "Ricky Martin",
+					"OpcionD": "Chayanne"
+				},
+				"Pista": "Es un ex-integrante del grupo Menudo.",
+				"RespuestaCorrecta": "Ricky Martin",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué canción de 2003 de Calle 13 se volvió viral por su letra humorística y ritmo urbano?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "La Jirafa",
+					"OpcionB": "¡Atrévete-te-te!",
+					"OpcionC": "Cumbia de los Aburridos",
+					"OpcionD": "No hay nadie como tú"
+				},
+				"Pista": "Invitaba a la gente a salir del clóset y destaparse.",
+				"RespuestaCorrecta": "¡Atrévete-te-te!",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Qué grupo de bachata liderado por Romeo Santos se hizo mundialmente famoso en 2002 con 'Obsesión'?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Monchy & Alexandra",
+					"OpcionB": "Aventura",
+					"OpcionC": "Xtreme",
+					"OpcionD": "Grupo Rush"
+				},
+				"Pista": "Son de Nueva York con raíces dominicanas.",
+				"RespuestaCorrecta": "Aventura",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué banda mexicana lanzó el polémico álbum '¿Dónde jugarán las niñas?' en 1997?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Café Tacvba",
+					"OpcionB": "Molotov",
+					"OpcionC": "Control Machete",
+					"OpcionD": "Fobia"
+				},
+				"Pista": "Contiene temas como 'Puto' y 'Gimme the Power'.",
+				"RespuestaCorrecta": "Molotov",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Qué banda de rock lanzó el álbum 'A Rush of Blood to the Head' en 2002?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "U2",
+					"OpcionB": "Coldplay",
+					"OpcionC": "Muse",
+					"OpcionD": "The Fray"
+				},
+				"Pista": "Incluye 'The Scientist' y 'Clocks'.",
+				"RespuestaCorrecta": "Coldplay",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Qué canción de 1991 de R.E.M. se convirtió en un himno del rock alternativo?",
+				"Imagen": "musica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Shiny Happy People",
+					"OpcionB": "Losing My Religion",
+					"OpcionC": "Everybody Hurts",
+					"OpcionD": "Man on the Moon"
+				},
+				"Pista": "Destaca por el uso de una mandolina en su melodía principal.",
+				"RespuestaCorrecta": "Losing My Religion",
+				"Valor": 550
+			}
+			
+			
+			
+		]
+	},
+	{
+		"Nombre": "Historia",
+		"Frase": "",
+		"Color": "Orange",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Qué conflicto bélico terminó tras el lanzamiento de bombas atómicas sobre Hiroshima y Nagasaki?",
+				"Imagen": "segunda_guerra_mundial.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Primera Guerra Mundial",
+					"OpcionB": "Guerra de Vietnam",
+					"OpcionC": "Segunda Guerra Mundial",
+					"OpcionD": "Guerra de Corea"
+				},
+				"Pista": "El conflicto finalizó oficialmente en 1945.",
+				"RespuestaCorrecta": "Segunda Guerra Mundial",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Qué civilización antigua construyó la ciudad de Machu Picchu en los Andes?",
+				"Imagen": "machu_picchu.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Aztecas",
+					"OpcionB": "Mayas",
+					"OpcionC": "Incas",
+					"OpcionD": "Chibchas"
+				},
+				"Pista": "Fue el imperio más grande de la América precolombina.",
+				"RespuestaCorrecta": "Incas",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llamaba la clase guerrera de la nobleza en el Japón feudal?",
+				"Imagen": "japon_feudal.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ninja",
+					"OpcionB": "Samurái",
+					"OpcionC": "Ronin",
+					"OpcionD": "Shogun"
+				},
+				"Pista": "Seguían el código ético del Bushido.",
+				"RespuestaCorrecta": "Samurái",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Quién lideró la independencia de varios países sudamericanos, ganándose el título de 'El Libertador'?",
+				"Imagen": "simon_bolivar.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "José de San Martín",
+					"OpcionB": "Simón Bolívar",
+					"OpcionC": "Bernardo O'Higgins",
+					"OpcionD": "Antonio José de Sucre"
+				},
+				"Pista": "En Costa Rica existió un zoologico en su nombre",
+				"RespuestaCorrecta": "Simón Bolívar",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Qué filósofo griego fue el maestro de Alejandro Magno?",
+				"Imagen": "aristoteles_filosofo.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sócrates",
+					"OpcionB": "Platón",
+					"OpcionC": "Aristóteles",
+					"OpcionD": "Epicuro"
+				},
+				"Pista": "Escribió sobre ética, política y biología.",
+				"RespuestaCorrecta": "Aristóteles",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llamaba la ruta comercial que conectaba a China con Europa durante la Edad Media?",
+				"Imagen": "ruta_seda.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Ruta de la Plata",
+					"OpcionB": "Ruta de la Seda",
+					"OpcionC": "Ruta de las Especias",
+					"OpcionD": "Ruta del Ámbar"
+				},
+				"Pista": "Llevaba el nombre del tejido más preciado de Oriente.",
+				"RespuestaCorrecta": "Ruta de la Seda",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿En qué año cayó el Muro de Berlín, simbolizando el fin de la Guerra Fría?",
+				"Imagen": "caida_muro_berlin.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "1985",
+					"OpcionB": "1989",
+					"OpcionC": "1991",
+					"OpcionD": "1993"
+				},
+				"Pista": "Sucedió el 9 de noviembre de ese año.",
+				"RespuestaCorrecta": "1989",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué nombre recibe el periodo de florecimiento cultural y artístico en Europa tras la Edad Media?",
+				"Imagen": "renacimiento_arte.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Barroco",
+					"OpcionB": "Ilustración",
+					"OpcionC": "Renacimiento",
+					"OpcionD": "Romanticismo"
+				},
+				"Pista": "Fue la época de Da Vinci, Miguel Ángel y Rafael.",
+				"RespuestaCorrecta": "Renacimiento",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál era el nombre de la capital del Imperio Azteca, sobre la cual se construyó la Ciudad de México?",
+				"Imagen": "tenochtitlan_ciudad.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Teotihuacán",
+					"OpcionB": "Tikal",
+					"OpcionC": "Tenochtitlán",
+					"OpcionD": "Chichén Itzá"
+				},
+				"Pista": "Fue fundada sobre un lago tras ver una señal divina.",
+				"RespuestaCorrecta": "Tenochtitlán",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿En qué año comenzó la Revolución Francesa con la toma de la Bastilla?",
+				"Imagen": "revolucion_francesa.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "1776",
+					"OpcionB": "1789",
+					"OpcionC": "1812",
+					"OpcionD": "1799"
+				},
+				"Pista": "Ocurrió a finales del siglo XVIII.",
+				"RespuestaCorrecta": "1789",
+				"Valor": 500
+			}
+
+		]
+	},
+	{
+		"Nombre": "Español",
+		"Frase": "",
+		"Color": "Yellow",
+		"Preguntas": [
+			{
+				"PreguntaPrincipal": "¿Cuál es la letra que no tiene sonido en nuestro idioma (excepto cuando va con la 'c')?",
+				"Imagen": "espanol.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "G",
+					"OpcionB": "H",
+					"OpcionC": "J",
+					"OpcionD": "Y"
+				},
+				"Pista": "Se le conoce como la letra 'muda'.",
+				"RespuestaCorrecta": "H",
+				"Valor": 100
+			},
+			{
+				"PreguntaPrincipal": "¿Qué autor es famoso por sus cuentos de terror como 'El gato negro'?",
+				"Imagen": "elgatonegro.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Stephen King",
+					"OpcionB": "Edgar Allan Poe",
+					"OpcionC": "H.P. Lovecraft",
+					"OpcionD": "Bram Stoker"
+				},
+				"Pista": "También escribió el poema 'El cuervo'.",
+				"RespuestaCorrecta": "Edgar Allan Poe",
+				"Valor": 150
+			},
+			{
+				"PreguntaPrincipal": "¿Qué autor escribió 'Crónica de una muerte anunciada'?",
+				"Imagen": "cronica.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Isabel Allende",
+					"OpcionB": "Gabriel García Márquez",
+					"OpcionC": "Jorge Luis Borges",
+					"OpcionD": "Pablo Neruda"
+				},
+				"Pista": "Es el mismo autor de 'El amor en los tiempos del cólera'.",
+				"RespuestaCorrecta": "Gabriel García Márquez",
+				"Valor": 200
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió el diario más famoso de la Segunda Guerra Mundial?",
+				"Imagen": "anafrank.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Virginia Woolf",
+					"OpcionB": "Ana Frank",
+					"OpcionC": "Simone de Beauvoir",
+					"OpcionD": "Agatha Christie"
+				},
+				"Pista": "Era una niña que se escondía en Ámsterdam.",
+				"RespuestaCorrecta": "Ana Frank",
+				"Valor": 250
+			},
+			{
+				"PreguntaPrincipal": "¿Cuál es la sílaba que se pronuncia con más fuerza en una palabra?",
+				"Imagen": "acentuacion.png",
+				"PosiblesRespuestas": {
+					"OpcionA": "Sílaba átona",
+					"OpcionB": "Sílaba tónica",
+					"OpcionC": "Diptongo",
+					"OpcionD": "Hiato"
+				},
+				"Pista": "A veces lleva tilde para marcarla.",
+				"RespuestaCorrecta": "Sílaba tónica",
+				"Valor": 300
+			},
+			{
+				"PreguntaPrincipal": "¿Qué obra narra la bajada al infierno, el purgatorio y el paraíso?",
+				"Imagen": "divina_comedia.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "La Eneida",
+					"OpcionB": "La Divina Comedia",
+					"OpcionC": "Fausto",
+					"OpcionD": "El Paraíso Perdido"
+				},
+				"Pista": "Escrita por el poeta italiano Dante Alighieri.",
+				"RespuestaCorrecta": "La Divina Comedia",
+				"Valor": 350
+			},
+			{
+				"PreguntaPrincipal": "¿Cómo se llama el animal que acompaña a Don Quijote en sus aventuras?",
+				"Imagen": "rocinante.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Babieca",
+					"OpcionB": "Rocinante",
+					"OpcionC": "Platero",
+					"OpcionD": "Bucéfalo"
+				},
+				"Pista": "Es un caballo flaco y viejo.",
+				"RespuestaCorrecta": "Rocinante",
+				"Valor": 400
+			},
+			{
+				"PreguntaPrincipal": "¿Qué significa que una palabra sea 'polisémica'?",
+				"Imagen": "banco.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Que no tiene significado",
+					"OpcionB": "Que tiene varios significados",
+					"OpcionC": "Que solo se usa en España",
+					"OpcionD": "Que tiene muchas letras"
+				},
+				"Pista": "Como la palabra 'Banco' (de sentarse o de dinero).",
+				"RespuestaCorrecta": "Que tiene varios significados",
+				"Valor": 450
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió 'Frankenstein'?",
+				"Imagen": "frankenstein1.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Jane Austen",
+					"OpcionB": "Mary Shelley",
+					"OpcionC": "Emily Brontë",
+					"OpcionD": "Charlotte Brontë"
+				},
+				"Pista": "Ideó la historia durante una noche de tormenta en Suiza.",
+				"RespuestaCorrecta": "Mary Shelley",
+				"Valor": 500
+			},
+			{
+				"PreguntaPrincipal": "¿Quién escribió 'Alicia en el país de las maravillas'?",
+				"Imagen": "lewis_carroll.jpg",
+				"PosiblesRespuestas": {
+					"OpcionA": "Lewis Carroll",
+					"OpcionB": "Roald Dahl",
+					"OpcionC": "J.M. Barrie",
+					"OpcionD": "Beatrix Potter"
+				},
+				"Pista": "Era el seudónimo del matemático Charles Lutwidge Dodgson. SU nombre empieza con L",
+				"RespuestaCorrecta": "Lewis Carroll",
+				"Valor": 550
+			}
+
+		]
+	}
+]
