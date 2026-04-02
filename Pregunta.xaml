@@ -9,13 +9,8 @@
     Title="Pregunta">
 
     <Grid>
-
-
-        
         <Grid.Transitions>
-            <EntranceThemeTransition 
-            FromHorizontalOffset="50" 
-            FromVerticalOffset="0" />
+            <EntranceThemeTransition FromHorizontalOffset="50" FromVerticalOffset="0" />
         </Grid.Transitions>
         <Grid.Background>
             <ImageBrush ImageSource="/Assets/fondoPregunta3.png" Stretch="Fill" />
@@ -36,8 +31,7 @@
         <!-- Header -->
         <TextBlock x:Name="PreguntaLabel" FontFamily="Super Wonder" Grid.Row="0" Grid.ColumnSpan="3" Text="Pregunta" FontSize="50" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap" />
 
-        <Canvas x:Name="ConfettiCanvas"
-            IsHitTestVisible="False"/>
+        <Canvas x:Name="ConfettiCanvas" IsHitTestVisible="False"/>
 
         <!-- Info (left) -->
         <StackPanel Grid.Row="1" Grid.Column="0" Orientation="Vertical" Margin="40,50,0,0">
@@ -60,10 +54,18 @@
 
         <!-- Opciones en una cuadrícula 2x2 -->
         <StackPanel Grid.Row="1" Grid.Column="2" Orientation="Vertical" HorizontalAlignment="Left" Margin="10,80,0,0" Spacing="8">
-            <Button x:Name="OpcionA" Content="Opcion1" Background="PaleGoldenrod" Foreground="Black" FontSize="28.25" Click="OpcionA_Click" />
-            <Button x:Name="OpcionB" Content="Opcion2" Background="PaleTurquoise" Foreground="Black" FontSize="28.25" Click="OpcionB_Click" />
-            <Button x:Name="OpcionC" Content="Opcion3" Background="LightSalmon" Foreground="Black" FontSize="28.25" Click="OpcionC_Click" />
-            <Button x:Name="OpcionD" Content="Opcion4" Background="Plum" Foreground="Black" FontSize="28.25" Click="OpcionD_Click" />
+            <Button x:Name="OpcionA" Background="SteelBlue" FontSize="28.25" Click="OpcionA_Click" MaxWidth="250">
+                <TextBlock x:Name="OpcionAText" Text="Opcion1" TextWrapping="Wrap"/>
+            </Button>
+            <Button x:Name="OpcionB" Background="Teal" FontSize="28.25" Click="OpcionB_Click" MaxWidth="250">
+                <TextBlock x:Name="OpcionBText" Text="Opcion2" TextWrapping="Wrap"/>
+            </Button>
+            <Button x:Name="OpcionC" Background="SlateBlue" FontSize="28.25" Click="OpcionC_Click" MaxWidth="250">
+                <TextBlock x:Name="OpcionCText" Text="Opcion3" TextWrapping="Wrap"/>
+            </Button>
+            <Button x:Name="OpcionD" Background="Olive" FontSize="28.25" Click="OpcionD_Click" MaxWidth="250">
+                <TextBlock x:Name="OpcionDText" Text="Opcion4" TextWrapping="Wrap"/>
+            </Button>
         </StackPanel>
 
         <!-- Bottom action buttons -->
@@ -96,10 +98,10 @@
             <Grid Height="120" Width="225" >
                 <Rectangle Margin="-25,0,0,0" x:Name="BotonPistaShadow" Height="120" Width="225" />
                 <Button Content="Pista" x:Name="BotonPista" Height="105" Width="200" Click="Pista_Click"  Background="Transparent" Foreground="White" BorderBrush="White" BorderThickness="4" FontSize="35" CornerRadius="8" FontWeight="Bold" />
-            <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,15,0">
+                <Viewbox Width="34" Height="34" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,15,0">
                     <InfoBadge x:Name="PistaCount" Background="Red" Foreground="White" FontFamily="Century Gothic" FontWeight="Bold"/>
-            </Viewbox>
-                </Grid>
+                </Viewbox>
+            </Grid>
 
         </StackPanel>
 
@@ -109,9 +111,10 @@
                     Click="MostrarRespuesta_Click"
                     PointerEntered="MostrarRespuesta_PointerEntered"
                     PointerExited="MostrarRespuesta_PointerExited"
-                    BorderThickness="0">
+                    BorderThickness="0"
+                    Background="Transparent">
                 <Border x:Name="MostrarRespuestaBorder" Background="Transparent">
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                    <StackPanel x:Name="MostrarRespuestaStackPanel" Orientation="Horizontal" VerticalAlignment="Center" Spacing="8" Background="Transparent">
                         <Image x:Name="MostrarRespuestaIcon" Width="130" Height="130" Source="ms-appx:///Assets/MostrarRespuesta96.png" Stretch="Uniform" Margin="-30"/>
                     </StackPanel>
                 </Border>
@@ -122,21 +125,24 @@
                 Click="RespuestaIncorrecta_Click"
                 PointerEntered="RespuestaIncorrecta_PointerEntered"
                 PointerExited="RespuestaIncorrecta_PointerExited"
-                BorderThickness="0">
+                BorderThickness="0"
+                Background="Transparent">
                 <Border x:Name="RespuestaIncorrectaBorder" Background="Transparent" >
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
-                        <Image x:Name="RespuestaIncorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaIncorrecta96.png" Stretch="Uniform" Margin="-30"/>
+                    <StackPanel x:Name="RespuestaIncorrectaStackPanel" Orientation="Horizontal" VerticalAlignment="Center" Spacing="8" Background="Transparent">
+                        <Image x:Name="RespuestaIncorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaIncorrecta96.png" Stretch="Uniform" Margin="-30" />
                     </StackPanel>
                 </Border>
 
             </Button>
+            
             <Button x:Name="RespuestaCorrecta"
                 Click="RespuestaCorrecta_Click"
                 PointerEntered="RespuestaCorrecta_PointerEntered"
                 PointerExited="RespuestaCorrecta_PointerExited"
-                BorderThickness="0">
+                BorderThickness="0"
+                Background="Transparent">
                 <Border x:Name="RespuestaCorrectaBorder" Background="Transparent" >
-                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                    <StackPanel x:Name="RespuestaCorrectaStackPanel" Orientation="Horizontal" VerticalAlignment="Center" Spacing="8" Background="Transparent">
                         <Image x:Name="RespuestaCorrectaIcon" Width="130" Height="130" Source="ms-appx:///Assets/RespuestaCorrecta96.png" Stretch="Uniform" Margin="-30"/>
                     </StackPanel>
                 </Border>

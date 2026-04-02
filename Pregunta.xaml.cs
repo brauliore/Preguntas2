@@ -160,10 +160,10 @@ namespace Preguntas2._0
             // Iniciar el timer una vez que se haya configurado el tiempo y el UI
             timer1.Start();
 
-            OpcionA.Content = posiblesRespuestas.OpcionA;
-            OpcionB.Content = posiblesRespuestas.OpcionB;
-            OpcionC.Content = posiblesRespuestas.OpcionC;
-            OpcionD.Content = posiblesRespuestas.OpcionD;
+            OpcionAText.Text = posiblesRespuestas.OpcionA;
+            OpcionBText.Text = posiblesRespuestas.OpcionB;
+            OpcionCText.Text = posiblesRespuestas.OpcionC;
+            OpcionDText.Text = posiblesRespuestas.OpcionD;
 
             OpcionA.Visibility = Visibility.Collapsed;
             OpcionB.Visibility = Visibility.Collapsed;
@@ -575,6 +575,9 @@ namespace Preguntas2._0
         {
             try
             {
+                RespuestaIncorrecta.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaIncorrectaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaIncorrectaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // icono hover (agrega Assets/start-hover.png)
                 RespuestaIncorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaIncorrectaFilled96.png"));
             }
@@ -586,6 +589,9 @@ namespace Preguntas2._0
         {
             try
             {
+                RespuestaIncorrecta.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaIncorrectaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaIncorrectaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // volver al icono normal
                 RespuestaIncorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaIncorrecta96.png"));
             }
@@ -597,6 +603,9 @@ namespace Preguntas2._0
         {
             try
             {
+                RespuestaCorrecta.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaCorrectaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaCorrectaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // icono hover (agrega Assets/start-hover.png)
                 RespuestaCorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaCorrectaFilled96.png"));
             }
@@ -608,6 +617,9 @@ namespace Preguntas2._0
         {
             try
             {
+                RespuestaCorrecta.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaCorrectaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                RespuestaCorrectaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // volver al icono normal
                 RespuestaCorrectaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/RespuestaCorrecta96.png"));
             }
@@ -619,6 +631,9 @@ namespace Preguntas2._0
         {
             try
             {
+                MostrarRespuestaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                BotonMostrarRespuesta.Background = new SolidColorBrush(Colors.Transparent);
+                MostrarRespuestaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // icono hover (agrega Assets/start-hover.png)
                 MostrarRespuestaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/MostrarRespuestaFilled96.png"));
             }
@@ -630,6 +645,9 @@ namespace Preguntas2._0
         {
             try
             {
+                MostrarRespuestaBorder.Background = new SolidColorBrush(Colors.Transparent);
+                BotonMostrarRespuesta.Background = new SolidColorBrush(Colors.Transparent);
+                MostrarRespuestaStackPanel.Background = new SolidColorBrush(Colors.Transparent);
                 // volver al icono normal
                 MostrarRespuestaIcon.Source = new BitmapImage(new Uri("ms-appx:///Assets/MostrarRespuesta96.png"));
             }
